@@ -12,6 +12,9 @@ const templates = {
 // Keep optional fields stable in both development and production schemas.
 exports.createSchemaCustomization = ({ actions }) => {
   actions.createTypes(`
+    type MarkdownRemarkFrontmatter {
+      reviewed: Boolean
+    }
     type CalendarEvent implements Node @dontInfer {
       slug: String!
       title: String!
@@ -26,7 +29,20 @@ exports.createSchemaCustomization = ({ actions }) => {
 };
 
 exports.createPages = async ({ graphql, actions }) => {
-  const { createPage } = actions;
+  const { createPage, createRedirect } = actions;
+
+  // Preserve bookmarks when school divisions move out of Programs.
+  const schoolRedirects = {
+    '/programs': '/schools/',
+    '/programs/high-school': '/schools/high-school/',
+    '/programs/middle-school': '/schools/middle-school/',
+    '/programs/pre-school': '/schools/preschool/',
+  };
+  Object.entries(schoolRedirects).forEach(([fromPath, toPath]) => {
+    [fromPath, `${fromPath}/`].forEach(legacyPath => {
+      createRedirect({ fromPath: legacyPath, toPath, isPermanent: true, redirectInBrowser: true });
+    });
+  });
 
   const result = await graphql(
     `
@@ -124,14 +140,10 @@ exports.onCreateNode = async ({ node, actions, getNode, getNodesByType, createNo
     const name = node.frontmatter && node.frontmatter.name;
     let slug = createFilePath({ node, getNode });
 
-    // Prepend /calendar only to source:calendar event entries
-    if (source === 'calendar') {
-      slug = `/calendar${slug}`;
-    }
-
-    // If slash exists in page name, generate a subnav page slug off it
-    if (name && name.indexOf('/') > -1) {
-      slug = `/${name.split('/').filter(text => !!text).join('/')}/`;
+    // Page URLs follow their content name, independently of the Markdown filename.
+    if (source === 'page' && name) {
+      const segments = name.split('/').map(segment => segment.trim().replace(/\s+/g, '-')).filter(Boolean);
+      slug = `/${segments.join('/')}/`;
     }
 
     createNodeField({

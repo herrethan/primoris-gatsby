@@ -312,7 +312,7 @@ nav .subnav ul { list-style: none; margin: 0; padding: 0; }
 nav .subnav li { margin: 0; }
 nav .subnav a { display: block; padding: 9px 12px; font-size: 14px; text-transform: none; letter-spacing: 0; font-weight: 400; }
 nav .subnav a:hover { background: var(--iceberg); }
-nav .department-menu-heading { font-weight: 700; color: var(--bondi-blue-dark); text-transform: uppercase; letter-spacing: .06em; border-bottom: 1px solid var(--alto); margin-bottom: 6px; }
+nav .department-menu-heading { padding: 9px 12px; margin: 0 0 6px; font-family: inherit; font-size: 14px; line-height: inherit; font-weight: 700; color: var(--bondi-blue-dark); text-transform: uppercase; letter-spacing: .06em; border-bottom: 1px solid var(--alto); }
 nav .departments-overview-link { border-bottom: 1px solid var(--alto); margin-bottom: 12px; font-weight: 600; }
 .nav-links :focus-visible { outline: 2px solid var(--bondi-blue-dark); outline-offset: 4px; }
 @media (min-width: 840px) {

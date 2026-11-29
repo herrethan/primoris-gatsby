@@ -4,7 +4,7 @@ import React, { useState, useEffect, useRef } from "react";
 import navData from "../../content/navigation.yml";
 import ChevronDown from "./chevron";
 import Magnifier from "./magnifier";
-import { departmentGroups, groupUrl } from "./departments";
+import { departmentGroups } from "./departments";
 
 const NavItem = ({ item, grouped = false }) => {
   const dropdown = useRef(null);
@@ -40,7 +40,7 @@ const NavItem = ({ item, grouped = false }) => {
               <a className="departments-overview-link" href={item.url}>Explore all departments</a>
               <div className="department-menu-columns">
                 {departmentGroups.map(group => <div key={group}>
-                  <a className="department-menu-heading" href={groupUrl(group)}>{group}</a>
+                  <h3 className="department-menu-heading">{group}</h3>
                   <ul>{item.subnav.filter(subject => subject.group === group).map(subject => (
                     <li key={subject.url}><a href={subject.url}>{subject.title}</a></li>
                   ))}</ul>

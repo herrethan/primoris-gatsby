@@ -5,27 +5,27 @@ const topics = [
   {
     id: "finding-the-right-fit",
     title: "Finding the right fit",
-    description: "Your child’s interests, pace, and learning needs.",
+    description: "Lorem ipsum dolor sit amet consectetur adipiscing.",
   },
   {
     id: "learning-and-student-life",
     title: "Learning & student life",
-    description: "Inside the classroom and beyond the lesson.",
+    description: "Lorem ipsum dolor sit amet consectetur adipiscing.",
   },
   {
     id: "visiting-and-applying",
     title: "Visiting & applying",
-    description: "From your first visit to an admissions decision.",
+    description: "Lorem ipsum dolor sit amet consectetur adipiscing elit.",
   },
   {
     id: "tuition-and-financial-assistance",
     title: "Tuition & financial assistance",
-    description: "Planning for your family’s next chapter.",
+    description: "Lorem ipsum dolor sit amet consectetur.",
   },
   {
     id: "everyday-essentials",
     title: "Everyday essentials",
-    description: "The practical details that help a day go smoothly.",
+    description: "Lorem ipsum dolor sit amet consectetur adipiscing elit sed.",
   },
 ]
 
@@ -88,9 +88,7 @@ const Faq = ({ html }) => {
       <aside className="faq-draft">
         <strong>Draft answers for review</strong>
         <span>
-          Sample copy while we confirm school policies, schedules, fees, and
-          admissions requirements. Please contact admissions for current
-          details.
+          Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna.
         </span>
       </aside>
       <div className="faq-layout">
@@ -109,8 +107,8 @@ const Faq = ({ html }) => {
             </ul>
           </nav>
           <div className="faq-personal">
-            <p>Every child has a story.</p>
-            <span>We’d love to hear yours.</span>
+            <p>Lorem ipsum dolor sit amet.</p>
+            <span>Lorem ipsum dolor sit amet.</span>
             <a href="/contact/">Talk with admissions</a>
           </div>
         </aside>
@@ -159,8 +157,7 @@ const Faq = ({ html }) => {
             <div className="faq-empty">
               <h2>Let’s try another question.</h2>
               <p>
-                Try a shorter phrase, browse a topic, or ask our admissions
-                team.
+                Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor.
               </p>
               <button type="button" onClick={clearSearch}>
                 Show all questions
@@ -179,8 +176,7 @@ const Faq = ({ html }) => {
             Some answers start with a conversation.
           </h2>
           <p>
-            Tell us what your child loves, what they need, and what you’re
-            hoping to find in a school.
+            Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna.
           </p>
         </div>
         <div className="faq-invitation-actions">

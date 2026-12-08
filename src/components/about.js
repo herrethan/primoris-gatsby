@@ -23,9 +23,9 @@ export const AboutNav = ({ pathname }) => (
 );
 
 const descriptions = {
-  FAQ: "Find answers about school life, admissions, and what to expect at Primoris.",
-  Teachers: "Meet the people behind the learning and explore their teaching stories.",
-  Awards: "Celebrate student accomplishments across academics, the arts, and competitions.",
+  FAQ: "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor.",
+  Teachers: "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod.",
+  Awards: "Lorem ipsum dolor sit amet consectetur adipiscing elit sed.",
 };
 
 export const AboutDirectory = () => (

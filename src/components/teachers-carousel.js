@@ -4,9 +4,9 @@ import departmentResources from "../../content/department-resources.json";
 import "../styles/teachers-carousel.css";
 
 const groupExamples = {
-  Science: "A sample investigation could ask students to make a prediction, choose what to measure, and compare a model with their observations.",
-  Humanities: "A sample discussion could begin with two interpretations of the same source, asking students which details support each reading.",
-  Enrichment: "A sample project could follow a composition, prototype, or performance from its first idea through feedback and a new version.",
+  Science: "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim.",
+  Humanities: "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+  Enrichment: "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut.",
 };
 
 const TeachersCarousel = ({ subject, group, pathname, layout = "carousel" }) => {
@@ -54,14 +54,14 @@ const TeachersCarousel = ({ subject, group, pathname, layout = "carousel" }) => 
         <div>
           <p className="subject-eyebrow">The people behind the questions</p>
           <h2 id="teachers-heading">Our teachers</h2>
-          <p className="teachers-introduction">Meet the educators who help curiosity grow.</p>
+          <p className="teachers-introduction">Lorem ipsum dolor sit amet consectetur adipiscing.</p>
         </div>
         {!isGrid && <div className="teachers-controls" aria-label="Teacher slider controls">
           <button type="button" onClick={() => move(-1)} disabled={position.start} aria-controls="teachers-track">Previous</button>
           <button type="button" onClick={() => move(1)} disabled={position.end} aria-controls="teachers-track">Next</button>
         </div>}
       </div>
-      {isPlaceholder && <p className="teachers-placeholder-note">Sample profiles · Fictional names and AI-generated portraits. Highlights are draft examples.</p>}
+      {isPlaceholder && <p className="teachers-placeholder-note">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor.</p>}
       <div className="teachers-track" id="teachers-track" ref={track} role="region" aria-roledescription={isGrid ? undefined : "carousel"} aria-label="Teacher profiles">
         {profiles.map((teacher, index) => (
           <article className="teacher-card" key={teacher.id} aria-label={`${teacher.name}, ${index + 1} of ${profiles.length}`}>
@@ -84,9 +84,9 @@ const TeachersCarousel = ({ subject, group, pathname, layout = "carousel" }) => 
           <div className="teacher-identity"><img src={activeTeacher.portrait} alt="" width="64" height="64" /><div><h3>{activeTeacher.name}</h3><p>{activeTeacher.focus}</p></div></div>
           <p className="teacher-dialog-subject">{subject}</p>
           <h2 id="teacher-highlight-heading">{activeTeacher.highlight.title}</h2>
-          {isPlaceholder && <p className="teacher-dialog-note">Not reviewed · This is a fictional teacher and an illustrative article, not a report of actual faculty or classroom work.</p>}
+          {isPlaceholder && <p className="teacher-dialog-note">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim.</p>}
           {activeTeacher.highlight.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
-          {isPlaceholder && !isGrid && <div className="teacher-dialog-example"><h3>A possible connection in this department</h3><p>{groupExamples[group] || "A sample project could connect ideas across subjects, giving students a chance to compare approaches and explain what they discover."}</p>{sampleActivity && <><h4>{sampleActivity.title}</h4><p>{sampleActivity.prompt}</p></>}</div>}
+          {isPlaceholder && !isGrid && <div className="teacher-dialog-example"><h3>A possible connection in this department</h3><p>{groupExamples[group] || "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut."}</p>{sampleActivity && <><h4>{sampleActivity.title}</h4><p>{sampleActivity.prompt}</p></>}</div>}
         </>}
       </dialog>
     </section>

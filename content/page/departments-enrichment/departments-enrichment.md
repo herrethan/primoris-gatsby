@@ -9,5 +9,5 @@ reviewed: false
 
 ## Make room for discovery.
 
-Explore the arts and finance, along with Friday Enrichment, Afterschool Programs, and [Summer Camp](/departments/summer-camp/). This section will bring together opportunities to pursue interests and discover new ones.
+Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor. [Summer Camp](/departments/summer-camp/). Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut.
 

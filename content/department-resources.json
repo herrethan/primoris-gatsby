@@ -5,43 +5,43 @@
       "Lower School": [
         {
           "title": "A seed journal",
-          "prompt": "Observe a germinating seed over several days. Record changes with dated drawings and discuss what you can and cannot infer."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut."
         },
         {
           "title": "Build a habitat",
-          "prompt": "Design a model habitat and explain how its features support the needs of a chosen organism."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et."
         },
         {
           "title": "Leaf detectives",
-          "prompt": "Compare fallen leaves. Choose observable features for sorting and explain a classification to a partner."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         }
       ],
       "Middle School": [
         {
           "title": "A fair plant comparison",
-          "prompt": "Plan a comparison of plant growth under two conditions. Identify the measurements and controls you would need."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore."
         },
         {
           "title": "Model a cell",
-          "prompt": "Build a model that shows relationships among cell structures. Explain one useful feature and one limitation of the model."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
         },
         {
           "title": "Food-web changes",
-          "prompt": "Draw a simple food web and predict how changing one population might affect the others."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         }
       ],
       "High School": [
         {
           "title": "Variation in a dataset",
-          "prompt": "Compare two sets of biological measurements. Describe spread as well as averages before proposing an explanation."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et."
         },
         {
           "title": "Evaluate an experiment",
-          "prompt": "Review a hypothetical investigation. Identify a confounding factor and propose a stronger design."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         },
         {
           "title": "Models of inheritance",
-          "prompt": "Use a simplified inheritance model to make predictions, then discuss what the model does not represent."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et."
         }
       ]
     }
@@ -52,43 +52,43 @@
       "Lower School": [
         {
           "title": "Roll and compare",
-          "prompt": "Compare how a toy rolls on two surfaces. Draw the setup and describe what makes the comparison fair."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna."
         },
         {
           "title": "Shadow stories",
-          "prompt": "Track the position of a shadow at different times. Describe the pattern without assuming a cause you have not tested."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut."
         },
         {
           "title": "Sound makers",
-          "prompt": "Make sounds using safe classroom objects. Compare how changing a vibration changes what you hear."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         }
       ],
       "Middle School": [
         {
           "title": "Motion on a graph",
-          "prompt": "Create a distance-time graph from a small dataset. Explain what its slope says about motion."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         },
         {
           "title": "A paper helicopter",
-          "prompt": "Change one feature of a paper helicopter. Plan repeated trials and explain why one flight is not enough."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna."
         },
         {
           "title": "Energy in a ramp",
-          "prompt": "Draw an energy story for an object moving down a ramp. Identify which quantities you could measure."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore."
         }
       ],
       "High School": [
         {
           "title": "Testing a motion model",
-          "prompt": "Compare measured motion with a mathematical model. Use residuals to describe disagreement."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor."
         },
         {
           "title": "Measurement uncertainty",
-          "prompt": "Measure the same quantity repeatedly. Explain why precision and agreement with a reference are different questions."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et."
         },
         {
           "title": "Design a mechanics study",
-          "prompt": "Propose a mechanics question, choose measurements, and state the assumptions required to interpret them."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         }
       ]
     }
@@ -99,43 +99,43 @@
       "Lower School": [
         {
           "title": "Sort the materials",
-          "prompt": "Compare safe everyday materials using visible or tactile properties. Explain how your sorting rule works."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         },
         {
           "title": "A mixture to separate",
-          "prompt": "Design a way to separate a mixture of large classroom objects. Explain which property makes your method possible."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna."
         },
         {
           "title": "Before and after",
-          "prompt": "Observe a teacher-selected change. Record only what you can observe before proposing an explanation."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         }
       ],
       "Middle School": [
         {
           "title": "Particles on paper",
-          "prompt": "Draw a particle model for a change of state. Explain which features of the drawing represent the real system."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
         },
         {
           "title": "A dissolving comparison",
-          "prompt": "Plan a teacher-supervised comparison using approved materials. Identify a variable to change and measurements to record."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et."
         },
         {
           "title": "Conservation in a model",
-          "prompt": "Use counters to model a rearrangement of particles. Explain how you checked that the count was conserved."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore."
         }
       ],
       "High School": [
         {
           "title": "Reasoning with quantities",
-          "prompt": "Use a hypothetical chemical relationship to connect a particle ratio with a quantitative prediction."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "Compare two explanations",
-          "prompt": "Evaluate two models for the same observation. Identify evidence that would help distinguish them."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "Design a chemical investigation",
-          "prompt": "Outline an investigation using teacher-approved procedures, including the variables, evidence, and limitations."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor."
         }
       ]
     }
@@ -146,43 +146,43 @@
       "Lower School": [
         {
           "title": "An unplugged algorithm",
-          "prompt": "Write directions for a partner to arrange objects. Revise any instruction that can be interpreted in two ways."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna."
         },
         {
           "title": "An interactive story",
-          "prompt": "Plan a simple interactive story with a clear starting state and two possible outcomes."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "Find the repeating step",
-          "prompt": "Describe a repeated task. Identify which part could be represented by a loop."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         }
       ],
       "Middle School": [
         {
           "title": "A pattern generator",
-          "prompt": "Write a rule that generates a growing number pattern. Test the rule against known cases."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         },
         {
           "title": "Debug the explanation",
-          "prompt": "Trace a short program with an incorrect output. Explain the cause before changing the code."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         },
         {
           "title": "A data question",
-          "prompt": "Organize a small dataset and write pseudocode to answer one clearly defined question."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         }
       ],
       "High School": [
         {
           "title": "Compare algorithms",
-          "prompt": "Design two approaches to the same task. Compare their clarity, outputs, and resource needs."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "A reproducible analysis",
-          "prompt": "Plan an analysis that another person could repeat from its inputs and documented steps."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "Build and evaluate",
-          "prompt": "Develop a project proposal with user needs, meaningful tests, and a discussion of limitations."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         }
       ]
     }
@@ -193,43 +193,43 @@
       "Lower School": [
         {
           "title": "A machine with a job",
-          "prompt": "Sketch a machine for a simple classroom task. Label its moving parts and explain how a person would use it."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut."
         },
         {
           "title": "A sequence to follow",
-          "prompt": "Create a sequence of movement instructions and ask a partner to act as the robot."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         },
         {
           "title": "Build and revise",
-          "prompt": "Make a small structure, test it against one clear goal, and record a change that improves it."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore."
         }
       ],
       "Middle School": [
         {
           "title": "Follow a route",
-          "prompt": "Plan a robot route with turns and stopping points. Explain how you would test positioning accuracy."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et."
         },
         {
           "title": "A sensor decision",
-          "prompt": "Draw a flowchart showing how a robot could respond to a sensor reading."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         },
         {
           "title": "A stronger mechanism",
-          "prompt": "Compare two mechanisms against the same constraint. Record the evidence behind your choice."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         }
       ],
       "High School": [
         {
           "title": "Feedback in action",
-          "prompt": "Propose a feedback rule for a moving system. Predict how it would respond to an error."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et."
         },
         {
           "title": "A reliable autonomous run",
-          "prompt": "Design repeated tests for an autonomous task. Define success before collecting results."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor."
         },
         {
           "title": "A design defense",
-          "prompt": "Prepare a proposal that weighs performance, reliability, complexity, and available materials."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod."
         }
       ]
     }
@@ -240,43 +240,43 @@
       "Lower School": [
         {
           "title": "A character in clues",
-          "prompt": "Choose a character and collect details that suggest what matters to them."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor."
         },
         {
           "title": "One story, two endings",
-          "prompt": "Write or tell two endings to a short story. Explain how each ending changes its meaning."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et."
         },
         {
           "title": "A poem of observations",
-          "prompt": "Use concrete observations to create a short poem. Read it aloud and revise one phrase."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         }
       ],
       "Middle School": [
         {
           "title": "A claim and its evidence",
-          "prompt": "Develop a claim about a short text and support it with carefully chosen details."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "A change of perspective",
-          "prompt": "Rewrite a scene from another viewpoint. Explain what the new narrator can and cannot know."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         },
         {
           "title": "The revision workshop",
-          "prompt": "Compare two drafts of a paragraph and explain how one revision improves its effect."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         }
       ],
       "High School": [
         {
           "title": "Two interpretations",
-          "prompt": "Construct two plausible readings of a passage. Evaluate the evidence for each."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor."
         },
         {
           "title": "A research conversation",
-          "prompt": "Frame a research question that connects a literary work with its historical context."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         },
         {
           "title": "A portfolio with purpose",
-          "prompt": "Plan a small writing portfolio and explain the craft choices that connect its pieces."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         }
       ]
     }
@@ -287,43 +287,43 @@
       "Lower School": [
         {
           "title": "A map of our community",
-          "prompt": "Draw a map that shows places important to a community. Explain what your map includes and leaves out."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna."
         },
         {
           "title": "An object tells a story",
-          "prompt": "Choose an everyday object and list questions a future historian might ask about it."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "A timeline with choices",
-          "prompt": "Create a short timeline. Explain why you selected its events."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do."
         }
       ],
       "Middle School": [
         {
           "title": "Two accounts of an event",
-          "prompt": "Compare two teacher-selected accounts. Identify agreements, differences, and missing perspectives."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do."
         },
         {
           "title": "Life in a past community",
-          "prompt": "Plan an exhibit about a historical community using objects, images, and short explanations."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         },
         {
           "title": "A map as an argument",
-          "prompt": "Compare two maps and explain how their design choices influence a viewer."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor."
         }
       ],
       "High School": [
         {
           "title": "A source investigation",
-          "prompt": "Trace the origin and context of a source before using it to support a claim."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         },
         {
           "title": "Debating an explanation",
-          "prompt": "Develop two explanations for a historical change and compare the evidence for each."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         },
         {
           "title": "A public history proposal",
-          "prompt": "Design a small exhibit or article for a public audience, with transparent sourcing and limitations."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         }
       ]
     }
@@ -334,43 +334,43 @@
       "Lower School": [
         {
           "title": "Greetings with a purpose",
-          "prompt": "Plan a short greeting exchange in Mandarin. Identify what each speaker needs to understand."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "A picture and a word",
-          "prompt": "Create a small illustrated vocabulary collection. Use each word in a meaningful context."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         },
         {
           "title": "Listen and notice",
-          "prompt": "Listen to a teacher-selected example. Record familiar sounds or words and one question."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         }
       ],
       "Middle School": [
         {
           "title": "A conversation with choices",
-          "prompt": "Plan a short Mandarin conversation with more than one possible response. Explain how a partner can keep it going."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
         },
         {
           "title": "Read for the main idea",
-          "prompt": "Use a short teacher-selected text to distinguish its main idea from unfamiliar details."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         },
         {
           "title": "Culture in an object",
-          "prompt": "Explore an object or practice from a Chinese-speaking context. Ask how it is used and avoid assuming every community shares the same practice."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim."
         }
       ],
       "High School": [
         {
           "title": "A perspective in context",
-          "prompt": "Compare two short sources on a cultural topic. Distinguish what each source says from your own interpretation."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore."
         },
         {
           "title": "An audience-aware message",
-          "prompt": "Draft a message in Mandarin for a defined audience. Explain how you would revise its tone and clarity."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna."
         },
         {
           "title": "A language portfolio",
-          "prompt": "Select examples of listening, speaking, reading, and writing that show a change in your ability over time."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore."
         }
       ]
     }
@@ -381,43 +381,43 @@
       "Lower School": [
         {
           "title": "Greetings with a purpose",
-          "prompt": "Plan a short greeting exchange in Korean. Identify what each speaker needs to understand."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "A picture and a word",
-          "prompt": "Create a small illustrated vocabulary collection. Use each word in a meaningful context."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         },
         {
           "title": "Listen and notice",
-          "prompt": "Listen to a teacher-selected example. Record familiar sounds or words and one question."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         }
       ],
       "Middle School": [
         {
           "title": "A conversation with choices",
-          "prompt": "Plan a short Korean conversation with more than one possible response. Explain how a partner can keep it going."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
         },
         {
           "title": "Read for the main idea",
-          "prompt": "Use a short teacher-selected text to distinguish its main idea from unfamiliar details."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         },
         {
           "title": "Culture in an object",
-          "prompt": "Explore an object or practice from a Korean-speaking context. Ask how it is used and avoid assuming every community shares the same practice."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim."
         }
       ],
       "High School": [
         {
           "title": "A perspective in context",
-          "prompt": "Compare two short sources on a cultural topic. Distinguish what each source says from your own interpretation."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore."
         },
         {
           "title": "An audience-aware message",
-          "prompt": "Draft a message in Korean for a defined audience. Explain how you would revise its tone and clarity."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna."
         },
         {
           "title": "A language portfolio",
-          "prompt": "Select examples of listening, speaking, reading, and writing that show a change in your ability over time."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore."
         }
       ]
     }
@@ -428,43 +428,43 @@
       "Lower School": [
         {
           "title": "Greetings with a purpose",
-          "prompt": "Plan a short greeting exchange in Spanish. Identify what each speaker needs to understand."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "A picture and a word",
-          "prompt": "Create a small illustrated vocabulary collection. Use each word in a meaningful context."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         },
         {
           "title": "Listen and notice",
-          "prompt": "Listen to a teacher-selected example. Record familiar sounds or words and one question."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         }
       ],
       "Middle School": [
         {
           "title": "A conversation with choices",
-          "prompt": "Plan a short Spanish conversation with more than one possible response. Explain how a partner can keep it going."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
         },
         {
           "title": "Read for the main idea",
-          "prompt": "Use a short teacher-selected text to distinguish its main idea from unfamiliar details."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         },
         {
           "title": "Culture in an object",
-          "prompt": "Explore an object or practice from a Spanish-speaking context. Ask how it is used and avoid assuming every community shares the same practice."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim."
         }
       ],
       "High School": [
         {
           "title": "A perspective in context",
-          "prompt": "Compare two short sources on a cultural topic. Distinguish what each source says from your own interpretation."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore."
         },
         {
           "title": "An audience-aware message",
-          "prompt": "Draft a message in Spanish for a defined audience. Explain how you would revise its tone and clarity."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna."
         },
         {
           "title": "A language portfolio",
-          "prompt": "Select examples of listening, speaking, reading, and writing that show a change in your ability over time."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore."
         }
       ]
     }
@@ -475,43 +475,43 @@
       "Lower School": [
         {
           "title": "A rhythm conversation",
-          "prompt": "Create a short rhythm and a contrasting response. Explain how a listener can hear the difference."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et."
         },
         {
           "title": "A sound map",
-          "prompt": "Listen to a familiar place and draw a map of the sounds you notice."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "A musical mood",
-          "prompt": "Choose sounds that suggest a mood. Explain which musical features contribute to the effect."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         }
       ],
       "Middle School": [
         {
           "title": "Theme and variation",
-          "prompt": "Create a short theme and change one feature at a time. Describe what remains recognizable."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         },
         {
           "title": "An ensemble rehearsal plan",
-          "prompt": "Choose a short passage and plan how a group could improve timing and balance."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "Music in context",
-          "prompt": "Compare two teacher-selected performances and describe differences supported by what you hear."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor."
         }
       ],
       "High School": [
         {
           "title": "A composition with constraints",
-          "prompt": "Plan a short composition with a clear structure and a defined set of musical materials."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         },
         {
           "title": "Interpretation in rehearsal",
-          "prompt": "Document how feedback changes your interpretation of a passage."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed."
         },
         {
           "title": "A listening commentary",
-          "prompt": "Prepare a commentary that connects musical features, context, and the effect of a performance."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         }
       ]
     }
@@ -522,43 +522,43 @@
       "Lower School": [
         {
           "title": "Tell it without words",
-          "prompt": "Use movement to communicate a simple event. Ask a partner what they understood."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         },
         {
           "title": "One line, three meanings",
-          "prompt": "Say a short line in three different ways. Explain how the meaning changes."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         },
         {
           "title": "Build a shared scene",
-          "prompt": "Create a short scene with a partner, giving each performer a clear role."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         }
       ],
       "Middle School": [
         {
           "title": "A character in evidence",
-          "prompt": "Use details from a short text to justify a character choice."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod."
         },
         {
           "title": "A rehearsal experiment",
-          "prompt": "Perform a scene with two different pacing choices. Compare the effect on an audience."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "Design for a story",
-          "prompt": "Sketch a simple visual or sound design and explain how it supports the scene."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         }
       ],
       "High School": [
         {
           "title": "An interpretation to defend",
-          "prompt": "Develop a performance interpretation and support its choices with evidence from the source material."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "A collaborative production plan",
-          "prompt": "Plan the roles, rehearsal milestones, and feedback process for a short performance."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor."
         },
         {
           "title": "A reflective performance portfolio",
-          "prompt": "Document how a piece changed from the first rehearsal to a later version."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         }
       ]
     }
@@ -569,43 +569,43 @@
       "Lower School": [
         {
           "title": "An object, three views",
-          "prompt": "Draw one object from three viewpoints. Describe how looking again changes what you notice."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "A texture collection",
-          "prompt": "Create a collection of drawn or safely gathered textures and use them to plan an image."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et."
         },
         {
           "title": "Color and a story",
-          "prompt": "Choose a small color palette to suggest a scene or mood. Explain your choices."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         }
       ],
       "Middle School": [
         {
           "title": "Composition as a choice",
-          "prompt": "Make two compositions with the same elements. Explain how the arrangement changes the effect."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "Art in its context",
-          "prompt": "Study a teacher-selected artwork and connect a visible feature with a question about its context."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         },
         {
           "title": "A material experiment",
-          "prompt": "Test two ways to use a material. Record what each method makes possible."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         }
       ],
       "High School": [
         {
           "title": "A sustained visual question",
-          "prompt": "Plan a short series of works investigating one question through different choices."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor."
         },
         {
           "title": "A critique and revision",
-          "prompt": "Use specific feedback to revise a work and explain which suggestions you accepted or declined."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         },
         {
           "title": "A portfolio narrative",
-          "prompt": "Select works that show a development in your thinking and write a short commentary for each."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et."
         }
       ]
     }
@@ -616,43 +616,43 @@
       "Lower School": [
         {
           "title": "A classroom shop",
-          "prompt": "Create a hypothetical shop with a fixed token budget. Explain which choices your budget allows."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         },
         {
           "title": "Save for a goal",
-          "prompt": "Use counters to model saving a fixed amount each week. Draw the pattern over time."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         },
         {
           "title": "Needs and trade-offs",
-          "prompt": "Discuss a fictional household choice. Explain how different priorities could lead to different decisions."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         }
       ],
       "Middle School": [
         {
           "title": "A budget with choices",
-          "prompt": "Build a hypothetical event budget. Revise it when one cost changes."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod."
         },
         {
           "title": "Compare unit prices",
-          "prompt": "Compare fictional packages with different quantities and prices. Keep the units visible in your reasoning."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         },
         {
           "title": "An interest model",
-          "prompt": "Use a simplified interest model to compare growth over time. State the assumptions of the model."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et."
         }
       ],
       "High School": [
         {
           "title": "A scenario-based budget",
-          "prompt": "Test a hypothetical budget under three different assumptions and identify the most sensitive inputs."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "Read a financial claim",
-          "prompt": "Analyze a fictional financial advertisement. Identify the evidence needed to assess its claim."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         },
         {
           "title": "A transparent decision model",
-          "prompt": "Create a comparison of two hypothetical options that clearly separates facts, assumptions, and unknowns."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         }
       ]
     }
@@ -663,43 +663,43 @@
       "Lower School": [
         {
           "title": "A tiny museum",
-          "prompt": "Choose a small collection and design labels that help another person see it in a new way."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore."
         },
         {
           "title": "A paper structure",
-          "prompt": "Build a paper structure for a clearly defined task. Test it and explain one improvement."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         },
         {
           "title": "Patterns around us",
-          "prompt": "Collect examples of a pattern in art, nature, or daily life. Explain what connects them."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         }
       ],
       "Middle School": [
         {
           "title": "Design a board game",
-          "prompt": "Create a game that depends on a mathematical or historical idea. Test whether the rules are clear."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore."
         },
         {
           "title": "A question across subjects",
-          "prompt": "Explore one question using evidence or methods from two different subjects."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod."
         },
         {
           "title": "A prototype for a problem",
-          "prompt": "Design a small prototype for a fictional classroom need and document feedback."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor."
         }
       ],
       "High School": [
         {
           "title": "An interdisciplinary proposal",
-          "prompt": "Frame a project that uses at least two disciplines and explain what each contributes."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         },
         {
           "title": "An exhibition of process",
-          "prompt": "Plan an exhibit that shows failed attempts as well as final results."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor."
         },
         {
           "title": "A student-led investigation",
-          "prompt": "Define a question, milestones, evidence, and a method for reflecting on the work."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         }
       ]
     }
@@ -710,43 +710,43 @@
       "Lower School": [
         {
           "title": "A makers club challenge",
-          "prompt": "Plan a small making task with a partner. Choose materials and explain how you will share the work."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna."
         },
         {
           "title": "A story circle",
-          "prompt": "Create a short shared story in which each participant contributes an idea."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor."
         },
         {
           "title": "A practice journal",
-          "prompt": "Choose a skill to practice in several short sessions and record what changes."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         }
       ],
       "Middle School": [
         {
           "title": "A club project proposal",
-          "prompt": "Suggest a small group project with a goal, materials list, and plan for sharing responsibilities."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore."
         },
         {
           "title": "A collaborative performance",
-          "prompt": "Plan a short performance or presentation that gives each participant a meaningful role."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."
         },
         {
           "title": "A design iteration log",
-          "prompt": "Document three versions of an idea and explain what prompted each revision."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor."
         }
       ],
       "High School": [
         {
           "title": "A student-led workshop",
-          "prompt": "Design a short workshop for a chosen audience, including a clear goal and a way to gather feedback."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna."
         },
         {
           "title": "A longer project plan",
-          "prompt": "Break an interest-based project into milestones and identify dependencies and likely obstacles."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor."
         },
         {
           "title": "A showcase with reflection",
-          "prompt": "Plan a showcase that explains both the finished work and the learning behind it."
+          "prompt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut."
         }
       ]
     }

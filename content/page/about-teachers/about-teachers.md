@@ -7,6 +7,6 @@ image: ../about/legos-carrying-rocks.jpg
 ---
 ## Meet our teachers
 
-Explore teaching stories about questions, collaboration, and discovery. The sample profiles below show how this page will introduce our faculty and their work in the classroom.
+Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud.
 
-Faculty biographies and teaching highlights will be added as they become available.
+Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor.

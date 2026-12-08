@@ -9,5 +9,5 @@ reviewed: false
 
 ## Language, culture, and the human story.
 
-Explore literature, history, and world languages. Together, these subjects give students ways to interpret ideas, communicate with purpose, and explore cultures.
+Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim.
 

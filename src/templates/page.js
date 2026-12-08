@@ -74,7 +74,7 @@ const PageTemplate = ({ data, location }) => {
         {(isDepartment || isSchool) && page.frontmatter.reviewed !== true && (
           <aside className="department-review-banner" aria-label="Content review status">
             <strong>Not reviewed</strong>
-            <span>{isSchool ? "Draft school content for review. Division boundaries, track details, electives, and sample schedules need school confirmation." : "Draft content for review. Curriculum, sample activities, and highlights are illustrative until approved."}</span>
+            <span>{isSchool ? "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et." : "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt."}</span>
           </aside>
         )}
         {isAboutOverview && <AboutDirectory />}

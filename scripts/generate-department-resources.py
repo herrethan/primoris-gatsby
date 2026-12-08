@@ -1,4 +1,4 @@
-"""Generate labeled draft project prompts for department previews (requires ReportLab)."""
+"""Generate Lorem ipsum resource previews while preserving their headings (requires ReportLab)."""
 import json
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -23,10 +23,10 @@ def build():
             division_slug = 'upper-school' if division == 'High School' else division.lower().replace(' ', '-')
             filename = f"{slug}-{division_slug}.pdf"
             doc = SimpleDocTemplate(str(OUT / filename), pagesize=(612,792), leftMargin=54, rightMargin=54, topMargin=42, bottomMargin=42, title=f"{subject['title']} - {division} sample projects", author='Primoris website draft')
-            story = [Paragraph('PRIMORIS ACADEMY / WEBSITE PREVIEW', styles['Brand']), Paragraph(escape(subject['title']), styles['Title']), Paragraph(escape(division) + ' | Three sample project prompts', styles['Prompt']), HRFlowable(width='100%', color=colors.HexColor('#00a5ae')), Spacer(1,14), Paragraph('NOT REVIEWED - illustrative draft', styles['Heading3']), Paragraph('Original sample prompts for reviewing the website format. These are not approved classroom materials, a confirmed syllabus, or a list of current offerings. Discuss activities and appropriate materials with a teacher.', styles['Prompt'])]
+            story = [Paragraph('PRIMORIS ACADEMY / WEBSITE PREVIEW', styles['Brand']), Paragraph(escape(subject['title']), styles['Title']), Paragraph(escape(division) + ' | Three sample project prompts', styles['Prompt']), HRFlowable(width='100%', color=colors.HexColor('#00a5ae')), Spacer(1,14), Paragraph('NOT REVIEWED - illustrative draft', styles['Heading3']), Paragraph('Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut.', styles['Prompt'])]
             for activity in activities:
                 story.extend([Paragraph(escape(activity['title']), styles['Heading3']), Paragraph(escape(activity['prompt']), styles['Prompt'])])
-            story.extend([Paragraph('Reflect and explain', styles['Heading3']), Paragraph('What did you discover? What evidence supports your explanation? What would you change or investigate next?', styles['Prompt'])])
+            story.extend([Paragraph('Reflect and explain', styles['Heading3']), Paragraph('Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et.', styles['Prompt'])])
             doc.build(story)
     print(f"Generated {sum(len(s['divisions']) for s in data.values())} draft resource PDFs.")
 

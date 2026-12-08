@@ -178,7 +178,7 @@ nav .subnav a:focus, nav .subnav a:hover {
   text-decoration: underline
 }
 
-@media (max-width: 840px) {
+@media (max-width: 839px) {
   .nav-opened nav {
     z-index: 10
   }
@@ -222,12 +222,14 @@ nav .subnav a:focus, nav .subnav a:hover {
   border: none;
   background: transparent;
   position: absolute;
-  top: 20px;
-  right: 20px;
+  top: 9px;
+  right: 9px;
   cursor: pointer;
   user-select: none;
-  width: 22px;
-  height: 22px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  touch-action: manipulation;
   z-index: 100
 }
 
@@ -248,8 +250,8 @@ nav .subnav a:focus, nav .subnav a:hover {
   -moz-transform-origin: 50% 50%;
   transform-origin: 50% 50%;
   position: absolute;
-  top: 0;
-  right: 0
+  top: 11px;
+  right: 11px
 }
 
 .hamburger .meat {
@@ -258,11 +260,11 @@ nav .subnav a:focus, nav .subnav a:hover {
   -ms-transition: opacity 0s .15s linear;
   -o-transition: opacity 0s .15s linear;
   transition: opacity 0s .15s linear;
-  top: 7px
+  top: 18px
 }
 
 .hamburger .bottom-bun {
-  top: 14px
+  top: 25px
 }
 
 .nav-opened .hamburger .top-bun,.nav-opened .hamburger .bottom-bun {
@@ -278,7 +280,7 @@ nav .subnav a:focus, nav .subnav a:hover {
   -moz-transform: rotate(45deg);
   -ms-transform: rotate(45deg);
   transform: rotate(45deg);
-  top: 7px
+  top: 18px
 }
 
 .nav-opened .hamburger .meat {
@@ -290,12 +292,13 @@ nav .subnav a:focus, nav .subnav a:hover {
   -moz-transform: rotate(-45deg);
   -ms-transform: rotate(-45deg);
   transform: rotate(-45deg);
-  top: 7px
+  top: 18px
 }
 
 /* Native disclosure menus support touch, keyboard, and desktop navigation. */
 .nav-dropdown > summary {
   cursor: pointer;
+  touch-action: manipulation;
   list-style: none;
   color: inherit;
   text-transform: uppercase;

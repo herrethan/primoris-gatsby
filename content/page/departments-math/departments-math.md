@@ -10,7 +10,7 @@ reviewed: false
 <div class="subject-page-links" aria-label="On this page">
   <a href="#approach">Our approach</a>
   <a href="#curriculum">Curriculum &amp; resources</a>
-  <a href="#highlights">Students &amp; teachers</a>
+  <a href="#highlights">Student highlights</a>
 </div>
 
 <section class="subject-intro" id="approach" aria-labelledby="approach-title">
@@ -25,17 +25,6 @@ reviewed: false
     <img src="/img/math-1.jpg" alt="Primoris students working together on mathematics" />
     <figcaption>Room to think deeply, share ideas, and discover a different approach.</figcaption>
   </figure>
-</section>
-
-<section class="subject-connections" aria-labelledby="connections-title">
-  <p class="subject-eyebrow">Ideas travel across subjects</p>
-  <h2 id="connections-title">Where mathematics meets discovery</h2>
-  <p>A project gives students something a worked example cannot: a chance to decide what to measure, uncover an unexpected pattern, and revise their explanation. These sample investigations show how mathematical ideas can connect across the curriculum.</p>
-  <div class="subject-card-grid">
-    <article><h3>Physics</h3><p>Measure a moving object, graph distance against time, and ask what the slope tells us about its motion.</p><a href="/departments/physics/">Explore Physics</a></article>
-    <article><h3>Computer Science</h3><p>Turn a pattern into an algorithm. Use code to test a conjecture, then explain what the output does and does not establish.</p><a href="/departments/computer-science/">Explore Computer Science</a></article>
-    <article><h3>Biology</h3><p>Compare measurements of growing plants. Use ratios, graphs, and variation to ask whether the evidence supports an explanation.</p><a href="/departments/biology/">Explore Biology</a></article>
-  </div>
 </section>
 
 <section id="curriculum" class="subject-curriculum" aria-labelledby="curriculum-title">
@@ -63,13 +52,12 @@ reviewed: false
 </section>
 
 <section id="highlights" class="subject-highlights" aria-labelledby="highlights-title">
-  <p class="subject-eyebrow">Students &amp; teachers</p>
+  <p class="subject-eyebrow">Student highlights</p>
   <h2 id="highlights-title">Ideas worth sharing</h2>
-  <p>A place for mathematical achievement, student investigations, and the questions our teachers are exploring.</p>
+  <p>A place for mathematical achievement and student investigations.</p>
   <div class="subject-card-grid">
     <article class="subject-highlight"><img src="/img/math-2.jpg" alt="Students collaborating during a Mathleague competition" /><div><p class="subject-eyebrow">From the awards archive · 2016–2020</p><h3>Five years of Mathleague state titles</h3><p>The school's awards archive records New Jersey State Champion results for five consecutive years, 2016–2020, and National Top 10 placements in 2018.</p><a href="/awards/">Explore the awards archive</a></div></article>
     <article class="subject-highlight"><div><p class="subject-eyebrow">Student work · Sample feature</p><h3>When does a pattern become a rule?</h3><p>A future student showcase could trace a question from a hand-built model to a conjecture, a computer experiment, and a written explanation.</p><p class="subject-note">Placeholder for an approved student project, images, and reflection.</p></div></article>
-    <article class="subject-highlight"><div><p class="subject-eyebrow">Teacher perspectives · Sample feature</p><h3>What can a graph hide?</h3><p>A future teacher article could explore how scale, units, and model assumptions change the story a graph seems to tell.</p><p class="subject-note">Placeholder for an approved teacher article or research feature.</p></div></article>
   </div>
 </section>
 

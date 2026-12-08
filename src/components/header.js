@@ -32,7 +32,9 @@ const NavItem = ({ item, grouped = false }) => {
       {!item.subnav ? <a href={item.url}>{item.title}</a> : (
         <details className="nav-dropdown" ref={dropdown}
           onBlur={event => {
-            if (!event.currentTarget.contains(event.relatedTarget)) event.currentTarget.open = false;
+            // Touch browsers can blur to the document before the summary click.
+            // Closing here would make that click reopen the dropdown.
+            if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) event.currentTarget.open = false;
           }}>
           <summary>{item.title}<ChevronDown /></summary>
           <div className={`subnav${grouped ? " grouped-subnav" : ""}`}>
@@ -58,7 +60,7 @@ const NavItem = ({ item, grouped = false }) => {
 
 const Header = ({ backgroundImg, height, children, darken=false, departmentPage=false, departmentSubnav=false, schoolPage=false }) => {
   const [navOpened, setNavOpened] = useState(false);
-  const toggleNav = () => setNavOpened(!navOpened);
+  const toggleNav = () => setNavOpened(opened => !opened);
 
   return (
     <header style={{ height: schoolPage ? "var(--school-banner-height, 300px)" : departmentPage ? `var(--department-banner-height, ${height || 100}px)` : height || 100 }}
@@ -78,7 +80,7 @@ const Header = ({ backgroundImg, height, children, darken=false, departmentPage=
             <span>Primoris Academy</span>
           </a>
         </h1>
-        <button className="hamburger" onClick={toggleNav} aria-label={navOpened ? "Close menu" : "Open menu"} aria-expanded={navOpened} aria-controls="main-navigation">
+        <button type="button" className="hamburger" onClick={toggleNav} aria-label={navOpened ? "Close menu" : "Open menu"} aria-expanded={navOpened} aria-controls="main-navigation">
           <span className="top-bun"></span>
           <span className="meat"></span>
           <span className="bottom-bun"></span>

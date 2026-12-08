@@ -81,7 +81,6 @@ const PageTemplate = ({ data, location }) => {
         {isFaq ? <Faq html={page.html} /> : <div dangerouslySetInnerHTML={{ __html: page.html }} />}
         {isTeachers && <TeachersCarousel subject="Teaching at Primoris" pathname={pathname} layout="grid" />}
         {(directoryGroup || /^\/departments\/?$/.test(pathname)) && <DepartmentDirectory group={directoryGroup} />}
-        {isDepartment && <TeachersCarousel subject={page.frontmatter.title} group={getDepartmentGroup(pathname)} pathname={pathname} />}
       </main>
 
       {isHighSchool && <StudentTestimonials />}

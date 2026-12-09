@@ -1,0 +1,61 @@
+{
+  "placeholder": true,
+  "profiles": [
+    {
+      "id": "maya-bennett",
+      "name": "Maya Bennett",
+      "portrait": "/img/teachers/maya-bennett.jpg",
+      "focus": "Lorem ipsum dolor sit.",
+      "highlight": {
+        "title": "Lorem ipsum dolor sit amet",
+        "excerpt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor.",
+        "paragraphs": [
+          "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex.",
+          "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi."
+        ]
+      }
+    },
+    {
+      "id": "daniel-park",
+      "name": "Daniel Park",
+      "portrait": "/img/teachers/daniel-park.jpg",
+      "focus": "Lorem ipsum dolor sit.",
+      "highlight": {
+        "title": "Lorem ipsum dolor sit",
+        "excerpt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore.",
+        "paragraphs": [
+          "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+          "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis."
+        ]
+      }
+    },
+    {
+      "id": "clara-ellis",
+      "name": "Clara Ellis",
+      "portrait": "/img/teachers/clara-ellis.jpg",
+      "focus": "Lorem ipsum dolor sit.",
+      "highlight": {
+        "title": "Lorem ipsum dolor sit",
+        "excerpt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et.",
+        "paragraphs": [
+          "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea.",
+          "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut."
+        ]
+      }
+    },
+    {
+      "id": "marcus-reed",
+      "name": "Marcus Reed",
+      "portrait": "/img/teachers/marcus-reed.jpg",
+      "focus": "Lorem ipsum dolor sit.",
+      "highlight": {
+        "title": "Lorem ipsum dolor sit",
+        "excerpt": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore.",
+        "paragraphs": [
+          "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis.",
+          "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea."
+        ]
+      }
+    }
+  ]
+}

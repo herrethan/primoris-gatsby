@@ -52,7 +52,7 @@ const TeachersCarousel = ({ subject, group, pathname, layout = "carousel" }) => 
     <section className={`teachers-section${isGrid ? " teachers-directory" : ""}`} id="our-teachers" aria-labelledby="teachers-heading">
       <div className="teachers-section-heading">
         <div>
-          <p className="subject-eyebrow">The people behind the questions</p>
+          <p className="subject-eyebrow">Lorem ipsum dolor sit amet</p>
           <h2 id="teachers-heading">Our teachers</h2>
           <p className="teachers-introduction">Lorem ipsum dolor sit amet consectetur adipiscing.</p>
         </div>
@@ -86,7 +86,7 @@ const TeachersCarousel = ({ subject, group, pathname, layout = "carousel" }) => 
           <h2 id="teacher-highlight-heading">{activeTeacher.highlight.title}</h2>
           {isPlaceholder && <p className="teacher-dialog-note">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim.</p>}
           {activeTeacher.highlight.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
-          {isPlaceholder && !isGrid && <div className="teacher-dialog-example"><h3>A possible connection in this department</h3><p>{groupExamples[group] || "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut."}</p>{sampleActivity && <><h4>{sampleActivity.title}</h4><p>{sampleActivity.prompt}</p></>}</div>}
+          {isPlaceholder && !isGrid && <div className="teacher-dialog-example"><h3>Lorem ipsum dolor sit amet consectetur</h3><p>{groupExamples[group] || "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut."}</p>{sampleActivity && <><h4>{sampleActivity.title}</h4><p>{sampleActivity.prompt}</p></>}</div>}
         </>}
       </dialog>
     </section>

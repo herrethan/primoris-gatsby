@@ -1,7 +1,7 @@
 ---
 name: admissions/faq
 title: FAQ
-blurb: "From the right fit to the first day, start with what matters to your family."
+blurb: "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore"
 date: 2023-09-13T15:15:31.996Z
 image: ground-mural.jpg
 ---

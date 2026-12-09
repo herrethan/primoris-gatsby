@@ -155,7 +155,7 @@ const Faq = ({ html }) => {
           />
           {count === 0 && (
             <div className="faq-empty">
-              <h2>Let’s try another question.</h2>
+              <h2>Lorem ipsum dolor sit</h2>
               <p>
                 Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor.
               </p>
@@ -171,9 +171,9 @@ const Faq = ({ html }) => {
         aria-labelledby="faq-invitation-title"
       >
         <div>
-          <p className="faq-eyebrow">Let’s get to know each other</p>
+          <p className="faq-eyebrow">Lorem ipsum dolor sit amet consectetur</p>
           <h2 id="faq-invitation-title">
-            Some answers start with a conversation.
+            Lorem ipsum dolor sit amet consectetur
           </h2>
           <p>
             Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna.

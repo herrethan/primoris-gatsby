@@ -30,7 +30,7 @@ const descriptions = {
 
 export const AboutDirectory = () => (
   <section className="about-directory" aria-labelledby="explore-about-heading">
-    <h2 id="explore-about-heading">Get to know Primoris</h2>
+    <h2 id="explore-about-heading">Lorem ipsum dolor sit</h2>
     <div className="about-directory-grid">
       {aboutPages.filter(page => descriptions[page.title]).map(page => (
         <a key={page.url} href={page.url}>

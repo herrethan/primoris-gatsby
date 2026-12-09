@@ -59,7 +59,7 @@ const PageTemplate = ({ data, location }) => {
               {isFaq && <p className="faq-eyebrow">Frequently asked questions</p>}
               {isSchool && <p className="school-eyebrow">{isSchoolOverview ? "Learning at Primoris" : <a href="/schools/">Our Schools</a>}</p>}
               {isMathematics && <p className="subject-eyebrow">Science at Primoris</p>}
-              <h1>{isFaq ? "A closer look at Primoris." : page.frontmatter.title}</h1>
+              <h1>{isFaq ? "Lorem ipsum dolor sit amet." : page.frontmatter.title}</h1>
               <div dangerouslySetInnerHTML={{ __html: page.frontmatter.blurb }}></div>
               {isSchool && <a className="button" href="/contact/">Inquire at Primoris</a>}
             </div>

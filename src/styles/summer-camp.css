@@ -1,0 +1,154 @@
+.summer-eyebrow {
+  color: var(--bondi-blue-dark);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.summer-banner {
+  background: var(--iceberg);
+}
+
+.summer-banner-inner {
+  display: grid;
+  gap: 28px;
+  align-items: center;
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.summer-banner img,
+.summer-hero img,
+.summer-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.summer-banner h2,
+.summer-banner p:first-child {
+  margin-top: 0;
+}
+
+.summer-banner p,
+.summer-hero p,
+.summer-intro p,
+.summer-about p,
+.summer-inquiry p {
+  line-height: 1.65;
+}
+
+.summer-hero {
+  display: grid;
+  gap: 32px;
+  align-items: center;
+  padding: 20px 0 36px;
+}
+
+.summer-hero h1 {
+  font-size: clamp(2.25rem, 5vw, 3.25rem);
+  line-height: 1.1;
+  margin: 16px 0;
+}
+
+.summer-lead {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.summer-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  padding: 28px;
+  margin: 0;
+  background: var(--iceberg);
+  border-radius: 12px;
+}
+
+.summer-details dt {
+  color: var(--bondi-blue-dark);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.summer-details dd {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.summer-details dd span {
+  display: block;
+}
+
+.summer-intro,
+.summer-about {
+  margin: 48px 0;
+}
+
+.summer-gallery {
+  display: grid;
+  gap: 24px;
+}
+
+.summer-gallery figure {
+  margin: 0;
+}
+
+.summer-gallery figcaption {
+  margin-top: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.summer-inquiry {
+  scroll-margin-top: 90px;
+  background: var(--iceberg);
+  padding: 24px 0;
+}
+
+.summer-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  overflow-wrap: anywhere;
+}
+
+.summer-banner .button,
+.summer-hero .button,
+.summer-inquiry .button {
+  background: var(--bondi-blue-dark);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.summer-banner a:focus-visible,
+.summer-hero a:focus-visible,
+.summer-inquiry a:focus-visible {
+  outline: 3px solid var(--governor-bay);
+  outline-offset: 4px;
+}
+
+@media (min-width: 640px) {
+  .summer-banner-inner {
+    grid-template-columns: 200px minmax(0, 1fr);
+  }
+
+  .summer-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 840px) {
+  .summer-hero {
+    grid-template-columns: 1.1fr 1fr;
+  }
+
+  .summer-details {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

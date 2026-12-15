@@ -7,6 +7,7 @@ import { initFullScreenToggle } from "../components/full-screen-toggle";
 import { initForms } from "../components/forms";
 import StudentTestimonials from "../components/student-testimonials";
 import Faq from "../components/faq";
+import SummerCampInquiry from "../components/summer-camp-inquiry";
 
 const departmentPages = [
   'English/Language Arts',
@@ -27,7 +28,7 @@ const darkHeaderPages = [
   'Pre School'
 ];
 
-const PageTemplate = ({ data, location }) => {
+const PageTemplate = ({ data, location, pageContext }) => {
   const page = data.markdownRemark;
   const image = page.frontmatter.image && page.frontmatter.image.publicURL;
 
@@ -58,6 +59,8 @@ const PageTemplate = ({ data, location }) => {
       </Header>
 
       <main className="content" dangerouslySetInnerHTML={{ __html: page.html }} />
+
+      {pageContext.slug === '/programs/summer-camp/' && <SummerCampInquiry />}
 
       {page.frontmatter.title === 'High school' && <StudentTestimonials />}
 

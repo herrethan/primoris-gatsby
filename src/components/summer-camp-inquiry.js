@@ -5,7 +5,7 @@ const SummerCampInquiry = () => (
   <section className="summer-inquiry" id="summer-inquiry" aria-labelledby="summer-inquiry-title">
     <div className="content">
       <p className="summer-eyebrow">Let’s explore together</p>
-      <h2 id="summer-inquiry-title">Start your summer adventure.</h2>
+      <h2 id="summer-inquiry-title">Start your summer adventure</h2>
       <p>Fill out our inquiry form to learn more about Primoris Summer Exploration Program.</p>
       <a
         className="button primary"

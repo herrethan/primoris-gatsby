@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
 
-const reply = 'Thank you for your inquiry. We look forward to being in touch about Primoris Exploration Summer Day Program.';
+const reply = 'Thank you for your inquiry. We look forward to being in touch about Primoris Summer Exploration Program.';
 const code = fs.readFileSync(path.join(__dirname, 'Code.gs'), 'utf8');
 
 function harness(legacy = false) {

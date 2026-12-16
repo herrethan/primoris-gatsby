@@ -1,6 +1,6 @@
 // Use a separate standalone Apps Script project owned by the school account.
-const SUMMER_CAMP_TITLE = 'Primoris Exploration Summer Day Program — 2027 Inquiry';
-const SUMMER_CAMP_REPLY = 'Thank you for your inquiry. We look forward to being in touch about Primoris Exploration Summer Day Program.';
+const SUMMER_CAMP_TITLE = 'Primoris Summer Exploration Program — 2027 Inquiry';
+const SUMMER_CAMP_REPLY = 'Thank you for your inquiry. We look forward to being in touch about Primoris Summer Exploration Program.';
 const SUMMER_CAMP_REQUESTS = {
   registration: 'Request the registration form',
   call: 'Help me schedule a call',
@@ -26,7 +26,7 @@ function setupSummerCamp() {
     }
 
     form.setTitle(SUMMER_CAMP_TITLE)
-      .setDescription('Nurture your child’s spark at Primoris Academy Summer Exploration! Hands-on academic enrichment for grades K–6 in Paramus, NJ. Five weekly sessions, July 5–August 6, 2027, Monday–Friday, 9:00am–3:00pm. This is an inquiry form, not registration. Please have a parent or guardian complete it.')
+      .setDescription('Nurture your child’s spark at Primoris Summer Exploration Program! Hands-on academic enrichment for grades K–6 in Paramus, NJ. Five weekly sessions, July 5–August 6, 2027, Monday–Friday, 9:00am–3:00pm. This is an inquiry form, not registration. Please have a parent or guardian complete it.')
       .setConfirmationMessage(SUMMER_CAMP_REPLY)
       .setCollectEmail(false)
       .setLimitOneResponsePerUser(false)
@@ -194,7 +194,7 @@ function sendSummerCampReply(event) {
       to: email,
       subject: 'Thank you for your Summer Program inquiry',
       body: body,
-      name: 'Primoris Academy Summer Exploration',
+      name: 'Primoris Summer Exploration Program',
       replyTo: 'summer@primorisacademy.org',
     });
     properties.setProperty(key, 'sent');

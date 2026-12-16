@@ -1,6 +1,6 @@
 ---
 name: programs/summer-camp
-title: Summer Program
+title: Primoris Summer Exploration Program
 blurb: ""
 date: 2026-12-15T12:00:00.000-05:00
 ---
@@ -8,7 +8,7 @@ date: 2026-12-15T12:00:00.000-05:00
   <div>
     <p class="summer-eyebrow">Primoris Academy · Summer 2027</p>
     <h1 id="summer-title">Nurture your child’s spark.</h1>
-    <p class="summer-lead">Primoris Academy Summer Exploration</p>
+    <p class="summer-lead">Primoris Summer Exploration Program</p>
     <p>An enriching, hands-on summer program for curious children in grades K–6. Explore exciting topics in STEM, Humanities, the Arts, and more.</p>
     <a class="button primary" href="#summer-inquiry">Inquire about Summer Program</a>
   </div>
@@ -24,7 +24,7 @@ date: 2026-12-15T12:00:00.000-05:00
 
 <section class="summer-intro" aria-labelledby="summer-discover">
   <h2 id="summer-discover">Big discoveries. Hands-on adventures.</h2>
-  <p>Primoris Academy Summer Exploration is a special place where learning and fun meet in a warm community of friends. It provides a fertile environment for curious young minds to explore exciting topics in a rewarding and hands-on environment. Each week features four different themed enrichment classes for each age group, with ample time for lunch and recess.</p>
+  <p>Primoris Summer Exploration Program is a special place where learning and fun meet in a warm community of friends. It provides a fertile environment for curious young minds to explore exciting topics in a rewarding and hands-on environment. Each week features four different themed enrichment classes for each age group, with ample time for lunch and recess.</p>
   <p>Come explore history, geography, science, literature, math, music, theater, creative writing, and so much more.</p>
 </section>
 
@@ -48,6 +48,6 @@ date: 2026-12-15T12:00:00.000-05:00
 </div>
 
 <section class="summer-about" aria-labelledby="summer-school">
-  <h2 id="summer-school">A joyful place to learn</h2>
+  <h2 id="summer-school">A joyful place to learn.</h2>
   <p>Primoris Academy is an independent school in Paramus, NJ. Our mission is to foster children into thoughtful, inquisitive individuals with bold aspirations. Our joyful, personal, and open education encourages our students to take natural interest and leadership in their school, local, and global communities.</p>
 </section>

@@ -1,4 +1,4 @@
-# Summer Program 2027 inquiry form
+# Primoris Summer Exploration Program 2027 inquiry form
 
 The website page is `/programs/summer-camp`. Its inquiry button uses the published
 Google Form link in `content/summer-camp.json` (`inquiryFormUrl`). Keep this link
@@ -85,7 +85,7 @@ tab; optionally link a Google Sheet or enable new-response notifications there.
 
 The on-screen confirmation and opening of every email are:
 
-> Thank you for your inquiry. We look forward to being in touch about Primoris Exploration Summer Day Program.
+> Thank you for your inquiry. We look forward to being in touch about Primoris Summer Exploration Program.
 
 Mail comes from the account that installs the trigger, with replies directed to
 `summer@primorisacademy.org`. A display name does not change the sending address.

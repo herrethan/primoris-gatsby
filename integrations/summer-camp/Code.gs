@@ -1,166 +1,175 @@
-// Use a separate standalone Apps Script project owned by the school account.
-const SUMMER_CAMP_TITLE = 'Primoris Summer Exploration Program — 2027 Inquiry';
-const SUMMER_CAMP_REPLY = 'Thank you for your inquiry. We look forward to being in touch about Primoris Summer Exploration Program.';
-const SUMMER_CAMP_REQUESTS = {
-  registration: 'Request the registration form',
-  call: 'Help me schedule a call',
-  question: 'I have a question',
-};
+// Keep this in the existing school-owned Apps Script project.
+// The live Google Form is the source of truth for its manually edited questions.
+const SUMMER_CAMP_EXISTING_FORM_ID = '1SkTfNsoPGKbelw12GFhHSErnz7DQ-gjsHx9g8FHf7TU';
+const SUMMER_CAMP_REPLY = 'Thank you for reaching out about Primoris Summer Exploration Program. We look forward to being in touch.';
 
+function summerCampForm_(properties) {
+  return FormApp.openById(properties.getProperty('SUMMER_CAMP_FORM_ID') || SUMMER_CAMP_EXISTING_FORM_ID);
+}
+
+// Retain the original editor entry point, now safe for a manually edited form.
 function setupSummerCamp() {
+  return configureSummerCampReply();
+}
+
+function configureSummerCampReply() {
   const lock = LockService.getScriptLock();
   lock.waitLock(30000);
   try {
     const properties = PropertiesService.getScriptProperties();
-    // Add the registration link in Script Properties when it becomes available.
-    summerCampLink_(properties, 'REGISTRATION_FORM_URL');
-    let formId = properties.getProperty('SUMMER_CAMP_FORM_ID');
-    let form;
-    if (formId) {
-      form = FormApp.openById(formId);
-    } else {
-      form = FormApp.create(SUMMER_CAMP_TITLE, false);
-      formId = form.getId();
-      // Save immediately so rerunning setup resumes this form.
-      properties.setProperty('SUMMER_CAMP_FORM_ID', formId);
+    const form = summerCampForm_(properties);
+    let emailItem;
+    if (!form.collectsEmail()) {
+      const items = form.getItems();
+      const savedId = properties.getProperty('SUMMER_CAMP_EMAIL_ITEM_ID');
+      emailItem = items.find(function (item) {
+        return String(item.getId()) === savedId && item.getType() === FormApp.ItemType.TEXT;
+      });
+      if (!emailItem) {
+        const matches = items.filter(function (item) {
+          return item.getType() === FormApp.ItemType.TEXT &&
+            item.getTitle().trim().toLowerCase() === 'parent/guardian email';
+        });
+        if (matches.length === 1) emailItem = matches[0];
+      }
+      if (!emailItem) {
+        throw new Error('Email question not identified. Run inspectSummerCampForm, then set SUMMER_CAMP_EMAIL_ITEM_ID to the parent email question ID in Script Properties. No questions have been changed.');
+      }
     }
 
-    form.setTitle(SUMMER_CAMP_TITLE)
-      .setDescription('Nurture your child’s spark at Primoris Summer Exploration Program! Hands-on academic enrichment for grades K–6 in Paramus, NJ. Five weekly sessions, July 5–August 6, 2027, Monday–Friday, 9:00am–3:00pm. This is an inquiry form, not registration. Please have a parent or guardian complete it.')
-      .setConfirmationMessage(SUMMER_CAMP_REPLY)
-      .setCollectEmail(false)
-      .setLimitOneResponsePerUser(false)
-      .setPublishingSummary(false)
-      .setShowLinkToRespondAgain(false);
-
-    // An explicit email field avoids requiring a Google sign-in for email collection.
-    const questions = [
-      ['Parent/guardian name', 'TEXT', true],
-      ['Parent/guardian email', 'TEXT', true],
-      ['Phone number', 'TEXT', false],
-      ['Child’s first name', 'TEXT', false],
-      ['Child’s grade in fall 2027', 'LIST', true],
-      ['Weeks of interest', 'CHECKBOX', false],
-      ['How can we help?', 'CHECKBOX', false],
-      ['Best times for a call', 'PARAGRAPH_TEXT', false],
-      ['Questions or anything you would like us to know', 'PARAGRAPH_TEXT', false],
-    ];
-    questions.forEach(function (question, index) {
-      const title = question[0];
-      const type = question[1];
-      let item = form.getItems().find(function (existing) {
-        return existing.getTitle() === title;
-      });
-      if (item && item.getType() !== FormApp.ItemType[type]) {
-        throw new Error('Unexpected question type: ' + title);
-      }
-      if (!item) {
-        if (type === 'TEXT') item = form.addTextItem();
-        if (type === 'LIST') item = form.addListItem();
-        if (type === 'CHECKBOX') item = form.addCheckboxItem();
-        if (type === 'PARAGRAPH_TEXT') item = form.addParagraphTextItem();
-      } else {
-        if (type === 'TEXT') item = item.asTextItem();
-        if (type === 'LIST') item = item.asListItem();
-        if (type === 'CHECKBOX') item = item.asCheckboxItem();
-        if (type === 'PARAGRAPH_TEXT') item = item.asParagraphTextItem();
-      }
-      item.setTitle(title).setRequired(question[2]);
-      // Keep added questions above the existing questions box on repeat setup.
-      form.moveItem(item.getIndex(), index);
-      if (title === 'Parent/guardian email') {
-        item.setValidation(FormApp.createTextValidation().requireTextIsEmail().build());
-        properties.setProperty('SUMMER_CAMP_EMAIL_ITEM_ID', String(item.getId()));
-      }
-      if (type === 'LIST') {
-        item.setChoiceValues(['Kindergarten', '1', '2', '3', '4', '5', '6']);
-      }
-      if (title === 'Weeks of interest') {
-        item.setChoiceValues([
-          'July 5–9', 'July 12–16', 'July 19–23', 'July 26–30', 'August 2–6', 'Not sure yet',
-        ]);
-      }
-      if (title === 'How can we help?') {
-        item.setChoiceValues([
-          SUMMER_CAMP_REQUESTS.registration, SUMMER_CAMP_REQUESTS.call, SUMMER_CAMP_REQUESTS.question,
-        ]).setHelpText('Choose any that apply. We’ll respond by email.');
-        properties.setProperty('SUMMER_CAMP_REQUESTS_ITEM_ID', String(item.getId()));
-      }
-      if (title === 'Phone number') {
-        item.setHelpText('Optional. Include the best number to reach you if you would like a call.');
-      }
-      if (title === 'Best times for a call') {
-        item.setHelpText('Optional. If requesting a call, share a few convenient times and your time zone.');
-      }
-      if (title === 'Questions or anything you would like us to know') {
-        item.setHelpText('Optional. Ask a question here, whether or not you selected an option above.');
-        properties.setProperty('SUMMER_CAMP_QUESTIONS_ITEM_ID', String(item.getId()));
-      }
-    });
+    properties.setProperty('SUMMER_CAMP_FORM_ID', form.getId());
+    if (emailItem) {
+      properties.setProperty('SUMMER_CAMP_EMAIL_ITEM_ID', String(emailItem.getId()));
+      console.log('Thank-you email recipient field: ' + emailItem.getTitle());
+    } else {
+      console.log('Thank-you emails use the email address collected by Google Forms.');
+    }
 
     const triggers = ScriptApp.getProjectTriggers().filter(function (trigger) {
       return trigger.getHandlerFunction() === 'sendSummerCampReply' &&
-        trigger.getTriggerSourceId() === formId &&
+        trigger.getTriggerSourceId() === form.getId() &&
         trigger.getEventType() === ScriptApp.EventType.ON_FORM_SUBMIT;
     });
     if (!triggers.length) {
       ScriptApp.newTrigger('sendSummerCampReply').forForm(form).onFormSubmit().create();
     }
-    // Retain one trigger owned by the account running setup.
     triggers.slice(1).forEach(function (trigger) { ScriptApp.deleteTrigger(trigger); });
 
-    if (form.supportsAdvancedResponderPermissions()) form.setPublished(true);
-    form.setAcceptingResponses(true);
+    // This is the only visible form content changed by reply configuration.
+    form.setConfirmationMessage(SUMMER_CAMP_REPLY);
+    console.log('Thank-you reply configured. Existing questions, choices, order, title, description, access, and responses are preserved.');
     console.log('Form editor: ' + form.getEditUrl());
-    console.log('Website inquiryFormUrl: ' + form.getPublishedUrl());
     return form.getPublishedUrl();
   } finally {
     lock.releaseLock();
   }
 }
 
-function summerCampLink_(properties, key) {
-  const value = (properties.getProperty(key) || '').trim();
-  if (value && !/^https:\/\/[a-z0-9.-]+(?::\d+)?(?:[/?#][^\s<>"\\]*)?$/i.test(value)) {
-    throw new Error(key + ' must be a complete HTTPS link.');
-  }
-  return value;
+// Read-only: logs question metadata, never submitted answers or email addresses.
+function inspectSummerCampForm() {
+  const form = summerCampForm_(PropertiesService.getScriptProperties());
+  const fields = form.getItems().map(function (item) {
+    return { id: String(item.getId()), title: item.getTitle(), type: String(item.getType()) };
+  });
+  console.log(JSON.stringify(fields));
+  return fields;
 }
 
-function summerCampReplyBody_(response, properties) {
-  const answers = response.getItemResponses();
-  function answerFor(property) {
-    const itemId = properties.getProperty(property);
-    const answer = answers.find(function (item) {
-      return String(item.getItem().getId()) === itemId;
-    });
-    return answer ? answer.getResponse() : '';
+// Run separately to create/link response storage; repeat runs reuse the same Sheet.
+function connectSummerCampSheet() {
+  const lock = LockService.getScriptLock();
+  lock.waitLock(30000);
+  try {
+    const properties = PropertiesService.getScriptProperties();
+    const form = summerCampForm_(properties);
+    let destinationId;
+    try {
+      destinationId = form.getDestinationId();
+    } catch (error) {
+      // Forms throws for an unlinked form instead of returning an empty ID.
+      // Preserve permission, quota, and other failures rather than creating a Sheet.
+      const message = String(error.message || error).trim();
+      if (!/^(?:Exception:\s*)?The form currently has no response destination\.?$/i.test(message)) {
+        throw error;
+      }
+      destinationId = null;
+    }
+    let sheet;
+    if (destinationId) {
+      if (form.getDestinationType() !== FormApp.DestinationType.SPREADSHEET) {
+        throw new Error('The form already has a different response destination. It has been preserved.');
+      }
+      sheet = SpreadsheetApp.openById(destinationId);
+    } else {
+      const savedId = properties.getProperty('SUMMER_CAMP_SHEET_ID');
+      sheet = savedId
+        ? SpreadsheetApp.openById(savedId)
+        : SpreadsheetApp.create('Primoris Summer Exploration Program 2027 — Inquiries');
+      // Persist before linking so interrupted setup does not create another Sheet.
+      properties.setProperty('SUMMER_CAMP_SHEET_ID', sheet.getId());
+      form.setDestination(FormApp.DestinationType.SPREADSHEET, sheet.getId());
+    }
+    properties.setProperty('SUMMER_CAMP_SHEET_ID', sheet.getId());
+    console.log('Response spreadsheet: ' + sheet.getUrl());
+    return sheet.getUrl();
+  } finally {
+    lock.releaseLock();
   }
-  const requested = answerFor('SUMMER_CAMP_REQUESTS_ITEM_ID');
-  const selections = Array.isArray(requested) ? requested : (requested ? [requested] : []);
-  const paragraphs = [SUMMER_CAMP_REPLY];
-  if (selections.indexOf(SUMMER_CAMP_REQUESTS.registration) !== -1) {
-    const registrationUrl = summerCampLink_(properties, 'REGISTRATION_FORM_URL');
-    paragraphs.push(registrationUrl
-      ? 'You requested the registration form. You can open it here:\n' + registrationUrl
-      : 'Your request for the registration form has been received. We’ll email it to you when it’s available.');
-  }
-  if (selections.indexOf(SUMMER_CAMP_REQUESTS.call) !== -1) {
-    paragraphs.push('We’ve received your request for a call. We’ll follow up by email to arrange a convenient time. If you haven’t shared a phone number or preferred times, you can reply to this email with those details.');
-  }
-  const question = String(answerFor('SUMMER_CAMP_QUESTIONS_ITEM_ID') || '').trim();
-  if (question || selections.indexOf(SUMMER_CAMP_REQUESTS.question) !== -1) {
-    paragraphs.push(question
-      ? 'We’ve received your question and will follow up by email.'
-      : 'Please reply to this email with your question, and we’ll be happy to help.');
-  }
-  return paragraphs.join('\n\n');
+}
+
+// Keep the summer reply brief, with the admissions email's colors and signature style.
+function summerCampMessage_(email) {
+  const signature = [
+    'Warm regards,',
+    'Primoris Summer Exploration Program',
+    'Primoris Academy',
+    '64 E. Midland Avenue, Paramus, NJ',
+    'https://primorisacademy.org',
+    'Tolle Ingenium: Lift Up Your Talent',
+  ];
+  const htmlBody = '<!doctype html><html lang="en"><head><meta charset="utf-8">' +
+    '<meta name="viewport" content="width=device-width, initial-scale=1">' +
+    '<meta name="color-scheme" content="light"><title>Thank you for your Summer Program inquiry</title>' +
+    '<style>@media only screen and (max-width:480px){.summer-email-pad{padding-left:20px!important;padding-right:20px!important}.summer-email-title{font-size:26px!important}}</style>' +
+    '</head><body style="margin:0;padding:0;background-color:#f0f1f5;font-family:Arial,Helvetica,sans-serif;color:#202020;-webkit-text-size-adjust:100%">' +
+    '<div style="display:none;max-height:0;overflow:hidden;mso-hide:all">We look forward to being in touch about Primoris Summer Exploration Program.</div>' +
+    '<table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#f0f1f5"><tr><td align="center" style="padding:28px 12px">' +
+    '<!--[if mso]><table role="presentation" width="600" align="center"><tr><td><![endif]-->' +
+    '<table role="presentation" width="600" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff" style="width:100%;max-width:600px;margin:0 auto;border-collapse:separate;border-spacing:0">' +
+    '<tr><td bgcolor="#029651" height="6" style="height:6px;font-size:0;line-height:0">&nbsp;</td></tr>' +
+    '<tr><td class="summer-email-pad" style="padding:28px 36px 24px;border-bottom:1px solid #e4eae6">' +
+    '<table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0"><tr>' +
+    '<td width="72" valign="middle" style="width:72px;padding-right:16px">' +
+    '<img src="https://primorisacademy.org/img/admissions-email/primoris-logo.jpg" width="56" height="56" alt="Primoris Academy crest" style="display:block;width:56px;height:56px;border:0;outline:none"></td>' +
+    '<td valign="middle" style="font-size:20px;line-height:1.4;font-weight:bold;color:#17523b">Primoris Academy</td>' +
+    '</tr></table></td></tr>' +
+    '<tr><td class="summer-email-pad" style="padding:32px 36px 36px">' +
+    '<p style="margin:0 0 12px;font-size:14px;line-height:1.5;font-weight:bold;letter-spacing:1px;color:#17523b">SUMMER EXPLORATION PROGRAM</p>' +
+    '<h1 class="summer-email-title" style="margin:0 0 20px;font-size:30px;line-height:1.2;font-weight:bold;color:#17523b">Thank you for reaching out</h1>' +
+    '<p style="margin:0 0 28px;font-size:16px;line-height:1.7;color:#202020">' + SUMMER_CAMP_REPLY + '</p>' +
+    '<table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0"><tr>' +
+    '<td style="border-left:3px solid #029651;padding:0 0 0 16px;font-size:16px;line-height:1.7;color:#202020">' +
+    'Warm regards,<br><strong style="color:#17523b">Primoris Summer Exploration Program</strong><br>Primoris Academy' +
+    '</td></tr></table></td></tr>' +
+    '<tr><td class="summer-email-pad" bgcolor="#17523b" align="center" style="padding:24px 36px;color:#ffffff;font-size:14px;line-height:1.8">' +
+    '<strong style="font-size:16px">Primoris Academy</strong><br>64 E. Midland Avenue, Paramus, NJ<br>' +
+    '<a href="https://primorisacademy.org" style="color:#ffffff;text-decoration:underline">Visit our website</a>' +
+    '<p style="margin:14px 0 0;font-size:14px;font-style:italic">Tolle Ingenium: Lift Up Your Talent</p>' +
+    '</td></tr></table><!--[if mso]></td></tr></table><![endif]--></td></tr></table></body></html>';
+  return {
+    to: email,
+    subject: 'Thank you for your Summer Program inquiry',
+    body: SUMMER_CAMP_REPLY + '\n\n' + signature.join('\n'),
+    htmlBody: htmlBody,
+    name: 'Primoris Summer Exploration Program',
+    replyTo: 'summer@primorisacademy.org',
+  };
 }
 
 function sendSummerCampReply(event) {
   const properties = PropertiesService.getScriptProperties();
-  if (!event || !event.response || !event.source ||
-      event.source.getId() !== properties.getProperty('SUMMER_CAMP_FORM_ID')) {
+  const formId = properties.getProperty('SUMMER_CAMP_FORM_ID') || SUMMER_CAMP_EXISTING_FORM_ID;
+  if (!event || !event.response || !event.source || event.source.getId() !== formId) {
     throw new Error('This function must run from the configured Google Form submission trigger.');
   }
   const responseId = event.response.getId();
@@ -169,7 +178,8 @@ function sendSummerCampReply(event) {
   const emailAnswer = event.response.getItemResponses().find(function (answer) {
     return String(answer.getItem().getId()) === emailItemId;
   });
-  const email = emailAnswer ? String(emailAnswer.getResponse()).trim() : '';
+  const email = String(event.response.getRespondentEmail() ||
+    (emailAnswer ? emailAnswer.getResponse() : '')).trim();
   if (!/^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/.test(email)) {
     throw new Error('A valid parent/guardian email is required.');
   }
@@ -186,17 +196,10 @@ function sendSummerCampReply(event) {
     if (MailApp.getRemainingDailyQuota() < 1) {
       throw new Error('Daily email quota reached. The inquiry is saved in Google Forms; reply manually.');
     }
-    // Build and validate requested links before marking delivery as started.
-    const body = summerCampReplyBody_(event.response, properties);
+    const message = summerCampMessage_(email);
     // Keep this marker if sending fails: delivery may be uncertain; do not send twice.
     properties.setProperty(key, 'sending');
-    MailApp.sendEmail({
-      to: email,
-      subject: 'Thank you for your Summer Program inquiry',
-      body: body,
-      name: 'Primoris Summer Exploration Program',
-      replyTo: 'summer@primorisacademy.org',
-    });
+    MailApp.sendEmail(message);
     properties.setProperty(key, 'sent');
   } finally {
     lock.releaseLock();

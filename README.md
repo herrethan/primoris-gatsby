@@ -43,9 +43,10 @@ checks and `npm run build` for Gatsby.
 
 The summer page lives at `/programs/summer-camp`, with links from Programs and the
 homepage banner. Page copy is in `content/page/programs-summer-camp/index.md`.
-See [the Summer Program form guide](integrations/summer-camp/README.md) to create its
-Google Form, activate the automatic email reply, and set the website's inquiry
-link in `content/summer-camp.json` (also editable under CMS → Config → Summer Program).
+See [the Summer Program form guide](integrations/summer-camp/README.md) to preserve
+the existing Google Form's manual edits, configure its single thank-you reply,
+and link a Google Sheet for responses. The website's inquiry link is in
+`content/summer-camp.json` (also editable under CMS → Config → Summer Program).
 Keep the published form link configured for the summer inquiry button.
 Run `npm run test:summer-camp` for the Google automation's mocked checks.
 

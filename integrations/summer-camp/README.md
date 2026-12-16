@@ -1,113 +1,129 @@
-# Primoris Summer Exploration Program 2027 inquiry form
+# Primoris Summer Exploration Program 2027 inquiries
 
-The website page is `/programs/summer-camp`. Its inquiry button uses the published
-Google Form link in `content/summer-camp.json` (`inquiryFormUrl`). Keep this link
-configured so visitors can submit inquiries.
+The **existing live Google Form is the source of truth for its manual edits**.
+This integration no longer creates a form, builds questions, changes choices,
+reorders fields, or changes titles, descriptions, access, and publishing settings.
+It sends the same thank-you email for every submission, regardless of selections.
+Registration links and conditional call/question replies have been removed.
 
-To update the existing live form's wording, copy the latest `Code.gs` into the
-same school Apps Script project and rerun **setupSummerCamp**. This reuses the
-existing form and trigger, preserves responses, updates the title and confirmation,
-and removes the contact details from the description. Saving the script also
-updates the installed trigger's email wording; no web-app deployment is needed.
+The website's existing form link is in `content/summer-camp.json`. Updating Apps
+Script does not require changing or deploying the website.
 
-The updated setup also adds **How can we help?** (choose any):
+## Update the existing form's reply
 
-- Request the registration form
-- Help me schedule a call
-- I have a question
+1. Sign into the school account and open the **existing Apps Script project** used
+   for this form. Replace its `Code.gs` with this directory's complete file and
+   save. Keep existing Script Properties; they identify the form, email question,
+   and previously sent replies. No new project or web-app deployment is needed.
+2. Run **configureSummerCampReply** and authorize any requested access. The old
+   **setupSummerCamp** entry point now calls the same question-preserving helper.
+   It changes only the on-screen confirmation message and the reply configuration.
+   Check the logged recipient-field title: it must be the parent/guardian's email.
+3. The existing stored email-question ID continues to work if its title was
+   manually changed. If that question was deleted/recreated, the helper can find
+   a unique text question named **Parent/guardian email**. Otherwise it stops
+   without changing questions. Run **inspectSummerCampForm**, find the parent
+   email question, set its ID as Script Property `SUMMER_CAMP_EMAIL_ITEM_ID`, then
+   rerun configuration. The inspector logs only question IDs/titles/types, not
+   submitted responses. If the form already collects email addresses natively,
+   the reply uses the collected respondent email instead. Email collection and
+   sign-in settings are not changed by this script.
+4. In Apps Script → Triggers, confirm the school account has one
+   **sendSummerCampReply** trigger for this form's submission event. Unrelated
+   triggers are preserved. Google exposes only the current account's triggers;
+   don't install a second copy under another account.
 
-It adds optional **Best times for a call** and keeps the existing optional
-**Questions or anything you would like us to know** paragraph box. Existing
-questions retain their IDs, and setup places the new fields before that questions
-box. Families can ask questions without selecting a checkbox.
+The on-screen confirmation and email message are:
 
-## Follow-up behavior
+> Thank you for reaching out about Primoris Summer Exploration Program. We look forward to being in touch.
 
-Each submission gets one email beginning with the thank-you message below, with
-additional paragraphs only for the relevant requests:
+The email includes the school crest, admissions-style green accents, a white
+message panel, and a sign-off from **Primoris Summer Exploration Program**. Its
+footer includes Primoris Academy's address, website, and school motto. It uses the
+same existing school-logo asset as the admissions integration. Email formatting
+uses tables, inline styles, a 600px maximum width, and mobile padding. The plain-text
+fallback contains the same message and signature. The form confirmation stays
+plain text. No registration, call, or question-specific paragraphs are added.
 
-- **Registration:** Until the registration link is available, acknowledge the
-  request and say it will be emailed when available. When ready, add Script
-  Property `REGISTRATION_FORM_URL` with the full HTTPS responder or PDF link.
-  Future requests automatically receive that link. No setup rerun or website
-  deployment is needed for this property change. Test that the link opens for
-  families outside the school. A link is included in the email; the PDF is not
-  attached. Earlier requests still need a separate manual follow-up from the
-  saved form responses; adding the link does not send a backlog of emails.
-- **Call:** Acknowledge the request and explain that the team will follow up by
-  email to arrange a convenient time. Invite families to reply with a phone
-  number or preferred times if they have not supplied them. Scheduling is manual;
-  no booking link, calendar event, or appointment confirmation is generated.
-- **Question:** Acknowledge a written question, even with no checkbox selection.
-  If the family selects the question option but leaves the box blank, invite them
-  to reply with their question.
+To apply this visual update, replace and save the complete `Code.gs` in the
+**existing** school Apps Script project. The installed form trigger uses the saved
+code; no setup rerun, new trigger, Sheet change, or web-app deployment is needed
+for the email styling. Submit one new controlled inquiry to check the email in a
+real inbox; an old response already marked `sent` is not sent again.
 
-Multiple selections combine into one reply. With no requests or question, the
-email contains only the original thank-you message. Invalid configured links
-fail before email delivery starts, rather than being sent to families.
+Run `npm run preview:summer-camp` for a local HTML/plain-text preview in
+`/private/tmp/primoris-summer-email-preview`. Previews use the checked-out logo
+without sending mail. Production uses
+`https://primorisacademy.org/img/admissions-email/primoris-logo.jpg`; its HTTP 200
+image response was checked while implementing this update. Browser previews do
+not verify actual Gmail/Outlook rendering, so review one delivered test email.
 
-In the school account's form, enable **Responses → More (⋮) → Get email
-notifications for new responses**, so the team sees requests requiring manual
-follow-up. Review the Responses tab for requested registration forms, calls, and
-questions. Autoreplies do not contact staff separately or resolve these requests.
+Emails use the subject **Thank you for your Summer Program inquiry**, the sender
+name **Primoris Summer Exploration Program**, and reply-to
+`summer@primorisacademy.org`. The actual sending address is the account that
+installed the trigger. Existing manually edited form options can stay for staff
+follow-up; they never change the automatic email. Old registration/request-related
+Script Properties are ignored and can be left in place.
 
-`Code.gs` creates the Google Form and installs an email reply when run in the
-school Google account. It is independent of the admissions integration.
+## Link Google Sheets response storage
 
-## Activate in the school Google account
+Use either option once, from the school account:
 
-1. Open [Apps Script](https://script.google.com/) in the account that should own
-   the form and send the replies. Create a **new standalone project** and paste
-   this directory's `Code.gs` into its script editor.
-2. Run **setupSummerCamp** and authorize Forms, email, and trigger access. It
-   creates and publishes the form, configures its confirmation message, and
-   installs a form submission trigger. Rerunning under the same account reuses
-   the saved form and trigger. Use one account for setup; triggers belong to the
-   account that installs them.
-3. Open the logged **Form editor** link. Review the questions and confirm responder
-   access is **anyone with the link**, including people outside the school.
-   Workspace policy may require changing responder access in the editor.
-4. Open the logged responder URL in a signed-out window. Submit one controlled
-   inquiry using an inbox you can check. Confirm that the response is saved, the
-   confirmation appears, and exactly one email arrives. Script/API-generated
-   responses do not exercise the installable submission trigger.
-5. Paste the logged **Website inquiryFormUrl** into `content/summer-camp.json`, or
-   CMS → Config → Summer Program → Google Forms inquiry link. Use the responder
-   `/viewform` URL, not the editor `/edit` URL. Rebuild/deploy the website to
-   activate its form button.
+- **In Apps Script:** Run **connectSummerCampSheet**. It reuses an already linked
+  response spreadsheet, or creates and links **Primoris Summer Exploration
+  Program 2027 — Inquiries**. Open the spreadsheet URL printed in the execution
+  log. Repeat runs reuse the same spreadsheet, including after an interrupted
+  link operation; an inaccessible saved spreadsheet produces an error instead of
+  silently creating a replacement. It does not rename, erase, reformat, or share
+  an existing spreadsheet.
+- **In Google Forms:** Open the existing form → **Responses → More (⋮) → Select
+  destination for responses → Create a new spreadsheet** (or select an existing
+  one). Google documents this flow in its
+  [response-storage guide](https://support.google.com/docs/answer/2917686?hl=en).
 
-The form asks for parent/guardian name and email, the child's grade in fall 2027,
-and optional phone, child's first name, weeks of interest, follow-up requests,
-preferred call times, and questions. It uses
-an email question with validation rather than Google-account email collection.
-It is an inquiry form, not registration. Responses remain in the form's Responses
-tab; optionally link a Google Sheet or enable new-response notifications there.
+Google Forms maintains the response columns and saves submissions to the linked
+Sheet. The thank-you script never appends rows, so email failures do not block
+Google's response storage. Inspect the linked sheet after setup to verify existing
+responses and a new test submission. If linked through Forms, verify the Sheet's
+actual title rather than assuming it has the script's suggested name.
 
-The on-screen confirmation and opening of every email are:
+If an earlier copy stopped with **The form currently has no response destination**,
+replace the script with this updated file and rerun **connectSummerCampSheet**.
+The helper now handles that specific unlinked-form exception; permission, quota,
+and other lookup failures still stop without creating a replacement spreadsheet.
 
-> Thank you for your inquiry. We look forward to being in touch about Primoris Summer Exploration Program.
+Share the response Sheet with the school staff who will handle inquiries. Review
+form and Sheet collaborator access separately. Turn on **Responses → More (⋮) →
+Get email notifications for new responses** for the school account that monitors
+inquiries. Calls and questions are handled manually.
 
-Mail comes from the account that installs the trigger, with replies directed to
-`summer@primorisacademy.org`. A display name does not change the sending address.
+## Final live check
+
+Open the published form as a family would, including outside the school account,
+and submit a controlled inquiry using an inbox you can check. Confirm:
+
+1. The manually edited questions/choices and public responder access are correct.
+2. The response appears in the form and linked Sheet.
+3. The on-screen thank-you and exactly one email contain the standard message.
+4. The school account receives its enabled new-response notification.
+
+Repeat with different option selections to confirm that the reply stays identical.
+Submitting a response through the Script/API does not exercise the installed
+submission trigger. These live checks have not been performed by the local tests.
+
+## Validation and recovery
+
+Run `npm run test:summer-camp` for mocked checks of manual-edit preservation,
+email-question binding, constant HTML/plain-text replies and signature, duplicate handling, quota/failure
+behavior, and spreadsheet linking/reuse/recovery. Tests create no real Google
+files and send no email. Website builds are unnecessary for script-only updates.
+
 Google email quotas and delivery still apply. Check Apps Script's Executions and
-trigger failure notices after setup. Failed email does not remove a saved inquiry.
-There is no automatic retry: quota failures require a manual reply. A `sending`
-Script Property indicates uncertain delivery; check Sent mail before sending again.
-Successful responses have a `SUMMER_CAMP_REPLY_<response ID>` property set to `sent`
-to prevent duplicate replies. Retain these markers for the program season.
+trigger failure notices. There is no automatic retry: a quota failure leaves the
+inquiry saved for manual follow-up. A `SUMMER_CAMP_REPLY_<response ID>` property of
+`sending` means delivery is uncertain; inspect Sent mail before retrying. A `sent`
+marker prevents duplicate replies. Keep these markers for the program season.
 
-## Validation
-
-Run `npm run test:summer-camp` for mocked setup/migration, combined requests,
-conditional registration delivery, manual call replies, free-text questions,
-duplicate handling, validation, and delivery-failure checks. No real forms or
-email are created by tests. After updating the live form, submit controlled tests
-for registration without a link, call only, written question only, and combined
-requests. Once the registration link is ready, test its delivery and confirm that
-families who did not request it do not receive it.
-Run `npm run build` for website validation. Google account permissions, public
-responder access, and actual email delivery require the live test above.
-
-References: [Form creation and settings](https://developers.google.com/apps-script/reference/forms/form),
+References: [Form settings and response destination](https://developers.google.com/apps-script/reference/forms/form),
 [form submission triggers](https://developers.google.com/apps-script/reference/script/form-trigger-builder),
 [MailApp](https://developers.google.com/apps-script/reference/mail/mail-app).

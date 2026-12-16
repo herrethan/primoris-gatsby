@@ -66,6 +66,7 @@
     "test:inquiry": "node integrations/inquiry-production/test.cjs",
     "test:calendar": "node scripts/test-calendar.cjs",
     "test:summer-camp": "node integrations/summer-camp/test.cjs",
-    "preview:inquiry": "node integrations/inquiry-production/preview.cjs"
+    "preview:inquiry": "node integrations/inquiry-production/preview.cjs",
+    "preview:summer-camp": "node integrations/summer-camp/preview.cjs"
   }
 }

@@ -34,7 +34,7 @@ date: 2026-12-15T12:00:00.000-05:00
     <figcaption>Make room for creativity</figcaption>
   </figure>
   <figure>
-    <img src="/img/summer-camp/science-experiment.jpg" alt="Two students measuring and pouring liquid during a hands-on science experiment" width="1200" height="900" loading="lazy">
+    <img src="/img/summer-camp/classroom-curiosity.jpg" alt="Two students watching a classroom activity with curiosity" width="640" height="480" loading="lazy">
     <figcaption>Follow a new curiosity</figcaption>
   </figure>
   <figure>

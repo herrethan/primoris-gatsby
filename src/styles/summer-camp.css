@@ -104,17 +104,14 @@
   line-height: 1.5;
 }
 
+.summer-gallery .summer-outdoor-photo {
+  object-position: center 32%;
+}
+
 .summer-inquiry {
   scroll-margin-top: 90px;
   background: var(--iceberg);
   padding: 24px 0;
-}
-
-.summer-contact {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px 24px;
-  overflow-wrap: anywhere;
 }
 
 .summer-banner .button,

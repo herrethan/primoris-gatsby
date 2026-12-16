@@ -6,17 +6,13 @@ const SummerCampInquiry = () => (
     <div className="content">
       <p className="summer-eyebrow">Let’s explore together</p>
       <h2 id="summer-inquiry-title">Start your summer adventure</h2>
-      <p>Contact Kate O’Brien, Program Director, to learn more about Primoris Exploration Summer Day Camp.</p>
+      <p>Fill out our inquiry form to learn more about Primoris Exploration Summer Day Program.</p>
       <a
         className="button primary"
-        href={summerCamp.inquiryFormUrl || "mailto:summer@primorisacademy.org?subject=Summer%20Exploration%202027%20Inquiry"}
+        href={summerCamp.inquiryFormUrl}
       >
-        {summerCamp.inquiryFormUrl ? "Summer Camp Inquiry Form" : "Email about Summer Camp"}
+        Summer Program Inquiry Form
       </a>
-      <p className="summer-contact">
-        <a href="mailto:summer@primorisacademy.org">summer@primorisacademy.org</a>
-        <a href="tel:+12017221000">201-722-1000</a>
-      </p>
     </div>
   </section>
 );

@@ -35,10 +35,10 @@ image: robotics-soulder.jpg
 
 <div class="row">
   <div class="column medium-6">
-    <h3>SUMMER CAMP 2027</h3>
+    <h3>SUMMER PROGRAM 2027</h3>
     <p>Join Primoris Summer Exploration for an enriching, hands-on program for curious kids in grades K–6. Explore STEM, Humanities, the Arts, and more.</p>
     <p>Five weekly sessions, July 5–August 6, 2027, in Paramus. Monday–Friday, 9:00am–3:00pm.</p>
-    <a href="/programs/summer-camp" class="button primary">Explore Summer Camp</a>
+    <a href="/programs/summer-camp" class="button primary">Explore Summer Program</a>
   </div>
   <div class="column medium-6">
     <img src="/img/summer-camp/building-together.jpg" alt="Two students with their colorful building-block project" width="640" height="480" loading="lazy">

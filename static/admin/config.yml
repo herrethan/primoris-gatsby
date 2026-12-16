@@ -89,15 +89,15 @@ collections:
   - label: 'Config'
     name: 'config'
     files: 
-      - label: 'Summer Camp'
+      - label: 'Summer Program'
         name: 'summer-camp'
         file: 'content/summer-camp.json'
         fields:
           - label: 'Google Forms inquiry link'
             name: 'inquiryFormUrl'
             widget: 'string'
-            required: false
-            hint: 'Paste the published responder link. Leave blank to use the summer email address.'
+            required: true
+            hint: 'Paste the published responder link for Summer Program inquiries.'
       - label: 'Navigation'
         name: 'navigation'
         file: 'content/navigation.yml'

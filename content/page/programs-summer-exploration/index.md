@@ -1,5 +1,5 @@
 ---
-name: programs/summer-camp
+name: programs/summer-exploration
 title: Primoris Summer Exploration Program
 blurb: ""
 date: 2026-12-15T12:00:00.000-05:00

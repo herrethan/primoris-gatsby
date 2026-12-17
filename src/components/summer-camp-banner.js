@@ -16,7 +16,7 @@ const SummerCampBanner = () => (
         <h2 id="summer-banner-title">Primoris Summer Exploration Program 2027</h2>
         <p>Hands-on exploration in STEM, Humanities, the Arts, and more.</p>
         <p>July 5–August 6 · Monday–Friday, 9am–3pm · Paramus, NJ</p>
-        <Link to="/programs/summer-camp" className="button primary">
+        <Link to="/programs/summer-exploration" className="button primary">
           Explore Summer Program
         </Link>
       </div>

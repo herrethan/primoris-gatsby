@@ -60,7 +60,7 @@ const PageTemplate = ({ data, location, pageContext }) => {
 
       <main className="content" dangerouslySetInnerHTML={{ __html: page.html }} />
 
-      {pageContext.slug === '/programs/summer-camp/' && <SummerCampInquiry />}
+      {pageContext.slug === '/programs/summer-exploration/' && <SummerCampInquiry />}
 
       {page.frontmatter.title === 'High school' && <StudentTestimonials />}
 

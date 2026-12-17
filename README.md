@@ -41,8 +41,11 @@ checks and `npm run build` for Gatsby.
 
 ## Summer Program 2027
 
-The summer page lives at `/programs/summer-camp`, with links from Programs and the
-homepage banner. Page copy is in `content/page/programs-summer-camp/index.md`.
+The summer page lives at `/programs/summer-exploration`, with links from Programs
+and the homepage banner. Page copy is in
+`content/page/programs-summer-exploration/index.md`. The old
+`/programs/summer-camp` address permanently redirects through `netlify.toml` after
+deployment.
 See [the Summer Program form guide](integrations/summer-camp/README.md) to preserve
 the existing Google Form's manual edits, configure its single thank-you reply,
 and link a Google Sheet for responses. The website's inquiry link is in

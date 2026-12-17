@@ -39,6 +39,17 @@ See [the inquiry guide](integrations/inquiry-production/README.md) for webhook s
 Google account migration, recovery and validation. Run `npm test` for mocked backend
 checks and `npm run build` for Gatsby.
 
+## Summer Program 2027
+
+The summer page lives at `/programs/summer-camp`, with links from Programs and the
+homepage banner. Page copy is in `content/page/programs-summer-camp/index.md`.
+See [the Summer Program form guide](integrations/summer-camp/README.md) to preserve
+the existing Google Form's manual edits, configure its single thank-you reply,
+and link a Google Sheet for responses. The website's inquiry link is in
+`content/summer-camp.json` (also editable under CMS → Config → Summer Program).
+Keep the published form link configured for the summer inquiry button.
+Run `npm run test:summer-camp` for the Google automation's mocked checks.
+
 <!-- AUTO-GENERATED-CONTENT:START (STARTER) -->
 <p align="center">
   <a href="https://www.gatsbyjs.org">

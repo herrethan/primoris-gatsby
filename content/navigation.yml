@@ -27,6 +27,8 @@ main:
         url: /programs/middle-school
       - title: Pre school
         url: /programs/pre-school
+      - title: Summer Program
+        url: /programs/summer-camp
   - title: Admissions
     url: /admissions/apply
     subnav:

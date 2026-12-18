@@ -42,15 +42,51 @@ checks and `npm run build` for Gatsby.
 ## Summer Program 2027
 
 The summer page lives at `/programs/summer-exploration`, with links from Programs
-and the homepage banner. Page copy is in
-`content/page/programs-summer-exploration/index.md`. The old
+and the homepage banner. All seasonal settings, copy, and six photos live in
+`content/summer-camp.json`, editable under **CMS → Config → Summer Program**. The old
 `/programs/summer-camp` address permanently redirects through `netlify.toml` after
 deployment.
+
+The CMS includes year/dates/hours/grades/location, program status, a separate
+homepage banner switch, the inquiry form link, six photos with image descriptions
+and crop focus, gallery captions/order, and editable page/status messages. The
+main program photo is also used in the Programs overview. Publishing a settings
+change rebuilds the website; no annual code edit is needed.
+
+Set status to **Preparing** before updating the next season, **Inquiries open**
+once details and the Google Form have been checked, and **Season finished** when
+the season ends. Preparing/finished hide seasonal dates and the homepage banner
+while keeping the program page and Programs link available. The inquiry button
+is also hidden unless **Accept general inquiries outside the season** is on.
+The **Show banner on the homepage** switch can hide the banner independently
+while inquiries are open. Changes take effect after publishing/rebuilding;
+there is no scheduled date-based switching in this version.
+
+The permanent program page is rendered by
+`src/pages/programs/summer-exploration.js`. The Programs Markdown page keeps its
+`<!-- summer-program-summary -->` marker where the shared settings-driven summary
+appears. Do not remove that marker when editing other Programs content. Search
+uses the same settings and excludes old seasonal dates when the status is inactive.
+
+On a Netlify **deploy-preview** URL, `/admin/` opens a temporary Summer Program
+CMS sandbox with the real fields and a live homepage/page preview. Saved changes
+exist only in browser memory and reset on reload; they never write to GitHub or
+the production CMS. You can also open `/admin/?preview=summer-program` to use
+the sandbox locally or on another preview domain. Production `/admin/` keeps its
+existing school login and Git Gateway publishing workflow. The sandbox supports
+trying image uploads, replacement, ordering, crop focus, status, and banner changes.
+
+Run `npm run test:summer-program` for annual rollover, seasonal behavior, photos,
+validation, and preview-isolation checks. `npm run build` validates required
+settings, date/year consistency while open, and the Programs summary marker.
+
 See [the Summer Program form guide](integrations/summer-camp/README.md) to preserve
 the existing Google Form's manual edits, configure its single thank-you reply,
 and link a Google Sheet for responses. The website's inquiry link is in
 `content/summer-camp.json` (also editable under CMS → Config → Summer Program).
 Keep the published form link configured for the summer inquiry button.
+The website CMS does not edit Google Form questions, Apps Script, or response
+Sheets; review/archive those separately during annual rollover.
 Run `npm run test:summer-camp` for the Google automation's mocked checks.
 
 <!-- AUTO-GENERATED-CONTENT:START (STARTER) -->

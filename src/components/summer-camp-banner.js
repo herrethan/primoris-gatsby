@@ -1,27 +1,27 @@
 import React from "react";
-import { Link } from "gatsby";
+import program from '../../content/summer-camp.json';
+import { PROGRAM_NAME, PROGRAM_PATH, programState, formatSeason } from '../utils/summer-program';
+import { SummerProgramPhoto } from './summer-program';
 
-const SummerCampBanner = () => (
+const SummerCampBanner = ({ settings = program, resolveImage }) => {
+  if (!programState(settings).showBanner) return null;
+  const schedule = formatSeason(settings.season);
+  return (
   <section className="summer-banner" aria-labelledby="summer-banner-title">
     <div className="content summer-banner-inner">
-      <img
-        src="/img/summer-camp/IMG_1474.jpg"
-        alt="Two students measuring and pouring liquid during a science experiment"
-        width="1200"
-        height="900"
-        loading="lazy"
-      />
+      <SummerProgramPhoto photo={settings.bannerPhoto} resolveImage={resolveImage} />
       <div>
-        <p className="summer-eyebrow">Primoris Academy · Grades K–6</p>
-        <h2 id="summer-banner-title">Primoris Summer Exploration Program 2027</h2>
-        <p>Hands-on exploration in STEM, Humanities, the Arts, and more.</p>
-        <p>July 5–August 6 · Monday–Friday, 9am–3pm · Paramus, NJ</p>
-        <Link to="/programs/summer-exploration" className="button primary">
+        <p className="summer-eyebrow">Primoris Academy · Grades {settings.season.grades}</p>
+        <h2 id="summer-banner-title">{PROGRAM_NAME} {settings.season.year}</h2>
+        <p>{settings.copy.bannerDescription}</p>
+        <p>{schedule.dates} · {settings.season.weekdays}, {schedule.compactHours} · {settings.season.location}</p>
+        <a href={PROGRAM_PATH} className="button primary">
           Explore Summer Program
-        </Link>
+        </a>
       </div>
     </div>
   </section>
-);
+  );
+};
 
 export default SummerCampBanner;

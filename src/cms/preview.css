@@ -1,0 +1,26 @@
+.summer-cms-preview {
+  font-family: Arial, sans-serif;
+}
+
+.summer-cms-label {
+  padding: 16px 24px;
+  margin: 0;
+  background: #eef1f6;
+  color: #34415a;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.summer-cms-notice {
+  margin: 16px;
+  padding: 20px;
+  border: 1px solid #b8d7d8;
+  background: #f4fbfb;
+  color: #252222;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.summer-cms-notice ul {
+  margin-bottom: 0;
+}

@@ -1,3 +1,69 @@
 {
-  "inquiryFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd-doLapgNafESBFpyBLRnuPwnMWc_UKsyJrpNPG9dltATuSw/viewform"
+  "season": {
+    "year": 2027,
+    "status": "open",
+    "startDate": "2027-07-05",
+    "endDate": "2027-08-06",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "weekdays": "Monday–Friday",
+    "sessionCount": 5,
+    "grades": "K–6",
+    "location": "Paramus, NJ"
+  },
+  "showHomepageBanner": true,
+  "offseasonInquiriesEnabled": false,
+  "inquiryFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd-doLapgNafESBFpyBLRnuPwnMWc_UKsyJrpNPG9dltATuSw/viewform",
+  "bannerPhoto": {
+    "image": "/img/summer-camp/IMG_1474.jpg",
+    "alt": "Two students measuring and pouring liquid during a science experiment",
+    "focusY": 50
+  },
+  "heroPhoto": {
+    "image": "/img/summer-camp/building-together.jpg",
+    "alt": "Two students proudly sharing their building-block creation",
+    "focusY": 50
+  },
+  "gallery": [
+    {
+      "image": "/img/summer-camp/painting-together.jpg",
+      "alt": "Two young students exploring watercolors at an art table",
+      "focusY": 50,
+      "caption": "Make room for creativity"
+    },
+    {
+      "image": "/img/summer-camp/classroom-curiosity.jpg",
+      "alt": "Two students watching a classroom activity with curiosity",
+      "focusY": 50,
+      "caption": "Follow a new curiosity"
+    },
+    {
+      "image": "/img/summer-camp/outdoor-friends.jpg",
+      "alt": "Five students smiling together outdoors on a sunny day",
+      "focusY": 32,
+      "caption": "Create new friendships"
+    },
+    {
+      "image": "/img/summer-camp/young-scientists.jpg",
+      "alt": "Two students wearing lab coats beside their science project",
+      "focusY": 50,
+      "caption": "Bring big ideas to life"
+    }
+  ],
+  "copy": {
+    "bannerDescription": "Hands-on exploration in STEM, Humanities, the Arts, and more.",
+    "heroHeading": "Nurture your child’s spark",
+    "heroIntroduction": "An enriching, hands-on summer program for curious children",
+    "heroTopics": "Explore exciting topics in STEM, Humanities, the Arts, and more.",
+    "introHeading": "Big discoveries, hands-on adventures",
+    "introText": "Primoris Summer Exploration Program is a special place where learning and fun meet in a warm community of friends. It provides a fertile environment for curious young minds to explore exciting topics in a rewarding and hands-on environment. Each week features four different themed enrichment classes for each age group, with ample time for lunch and recess.",
+    "topicsText": "Come explore history, geography, science, literature, math, music, theater, creative writing, and so much more.",
+    "aboutHeading": "A joyful place to learn",
+    "aboutText": "Primoris Academy is an independent school in Paramus, NJ. Our mission is to foster children into thoughtful, inquisitive individuals with bold aspirations. Our joyful, personal, and open education encourages our students to take natural interest and leadership in their school, local, and global communities.",
+    "inquiryEyebrow": "Let’s explore together",
+    "inquiryHeading": "Start your summer adventure",
+    "inquiryText": "Fill out our inquiry form to learn more about Primoris Summer Exploration Program.",
+    "preparingMessage": "Next summer’s details are coming soon. Explore the program below and check back for dates and inquiry information.",
+    "finishedMessage": "Thank you for a wonderful summer. This season has finished; details for the next Summer Exploration Program will be shared here."
+  }
 }

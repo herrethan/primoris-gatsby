@@ -104,8 +104,24 @@
   line-height: 1.5;
 }
 
-.summer-gallery .summer-outdoor-photo {
-  object-position: center 32%;
+.summer-status {
+  padding: 24px;
+  margin: 0 0 28px;
+  border-left: 4px solid var(--bondi-blue-dark);
+  background: var(--iceberg);
+}
+
+.summer-status h2 {
+  margin-top: 0;
+}
+
+.summer-status p {
+  line-height: 1.65;
+  margin-bottom: 0;
+}
+
+.summer-summary {
+  margin-top: 24px;
 }
 
 .summer-inquiry {

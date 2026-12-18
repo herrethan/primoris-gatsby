@@ -1,6 +1,16 @@
 const path = require(`path`)
 const { createFilePath, loadNodeContent } = require(`gatsby-source-filesystem`)
 const { readCalendarCsv } = require('./scripts/lib/calendar-csv.cjs')
+const fs = require('fs');
+const { validateSummerProgram, SUMMARY_MARKER } = require('./src/utils/summer-program');
+
+exports.onPreBootstrap = ({ reporter }) => {
+  const settings = JSON.parse(fs.readFileSync(path.resolve('content/summer-camp.json'), 'utf8'));
+  const errors = validateSummerProgram(settings);
+  const programsPage = fs.readFileSync(path.resolve('content/page/programs/index.md'), 'utf8');
+  if (programsPage.split(SUMMARY_MARKER).length !== 2) errors.push('The Programs page must contain its Summer Program summary marker exactly once.');
+  if (errors.length) reporter.panicOnBuild('Summer Program settings:\n' + errors.join('\n'));
+};
 
 const templates = {
   'page': path.resolve(`./src/templates/page.js`),

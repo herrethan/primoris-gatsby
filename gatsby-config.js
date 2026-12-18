@@ -1,3 +1,6 @@
+const summerProgram = require('./content/summer-camp.json');
+const { summerSearchRecord } = require('./src/utils/summer-program');
+
 module.exports = {
   siteMetadata: {
     title: `Primoris Academy`,
@@ -125,6 +128,7 @@ module.exports = {
                 slug: node.fields.slug,
                 title: node.frontmatter.title,
             })),
+            summerSearchRecord(summerProgram),
             ...data.allCalendarEvent.nodes,
           ],
       }
@@ -137,7 +141,13 @@ module.exports = {
     //     pathToConfigModule: `src/utils/typography`,
     //   },
     // },
-    `gatsby-plugin-netlify-cms`
+    {
+      resolve: `gatsby-plugin-netlify-cms`,
+      options: {
+        modulePath: `${__dirname}/src/cms/cms.js`,
+        manualInit: true,
+      },
+    }
     // this (optional) plugin enables Progressive Web App + Offline functionality
     // To learn more, visit: https://gatsby.dev/offline
     // `gatsby-plugin-offline`,

@@ -89,15 +89,224 @@ collections:
   - label: 'Config'
     name: 'config'
     files: 
-      - label: 'Summer Program'
-        name: 'summer-camp'
-        file: 'content/summer-camp.json'
+      - label: Summer Program
+        name: summer-camp
+        file: content/summer-camp.json
+        media_folder: /static/img/summer-camp
+        public_folder: /img/summer-camp
         fields:
-          - label: 'Google Forms inquiry link'
-            name: 'inquiryFormUrl'
-            widget: 'string'
-            required: true
-            hint: 'Paste the published responder link for Summer Program inquiries.'
+          - label: Season details
+            name: season
+            widget: object
+            collapsed: false
+            fields:
+              - label: Program year
+                name: year
+                widget: number
+                value_type: int
+                min: 2000
+                max: 2200
+              - label: Program status
+                name: status
+                widget: select
+                options:
+                  - label: Preparing — details coming soon
+                    value: preparing
+                  - label: Inquiries open
+                    value: open
+                  - label: Season finished
+                    value: finished
+                hint: >-
+                  Preparing and finished keep the page available, hide seasonal dates and the homepage banner, and
+                  show the matching message.
+              - label: First day
+                name: startDate
+                widget: datetime
+                required: false
+                date_format: 'MMM D, YYYY'
+                time_format: false
+                format: YYYY-MM-DD
+                picker_utc: true
+                hint: Required when inquiries are open. Use dates in the selected program year.
+              - label: Last day
+                name: endDate
+                widget: datetime
+                required: false
+                date_format: 'MMM D, YYYY'
+                time_format: false
+                format: YYYY-MM-DD
+                picker_utc: true
+                hint: Required when inquiries are open. Use dates in the selected program year.
+              - label: Day starts
+                name: startTime
+                widget: string
+                pattern:
+                  - '^([01][0-9]|2[0-3]):[0-5][0-9]$'
+                  - 'Enter a 24-hour time such as 09:00 or 15:00.'
+                hint: 'Use 24-hour time: 09:00 = 9am, 15:00 = 3pm.'
+              - label: Day ends
+                name: endTime
+                widget: string
+                pattern:
+                  - '^([01][0-9]|2[0-3]):[0-5][0-9]$'
+                  - 'Enter a 24-hour time such as 09:00 or 15:00.'
+                hint: 'Use 24-hour time: 09:00 = 9am, 15:00 = 3pm.'
+              - label: Days of the week
+                name: weekdays
+                widget: string
+              - label: Number of weekly sessions
+                name: sessionCount
+                widget: number
+                value_type: int
+                min: 1
+                max: 52
+              - label: Grade range
+                name: grades
+                widget: string
+                hint: 'For example, K–6. Updates the banner, page introduction, and program details.'
+              - label: Location
+                name: location
+                widget: string
+          - label: Show banner on the homepage
+            name: showHomepageBanner
+            widget: boolean
+            default: true
+            hint: >-
+              The banner appears only while the program status is “Inquiries open” and this switch is on. The
+              program page stays available when the banner is off.
+          - label: Accept general inquiries outside the season
+            name: offseasonInquiriesEnabled
+            widget: boolean
+            default: false
+            hint: >-
+              Allows the inquiry form button to remain available during preparing/finished states. Confirm your
+              Google Form is suitable for year-round inquiries.
+          - label: Google Forms inquiry link
+            name: inquiryFormUrl
+            widget: string
+            required: false
+            hint: >-
+              Published responder link, not the editing link. Required while inquiries are open or general
+              inquiries are enabled.
+          - label: Homepage banner photo
+            name: bannerPhoto
+            widget: object
+            collapsed: true
+            fields:
+              - label: Photo
+                name: image
+                widget: image
+              - label: Image description
+                name: alt
+                widget: string
+                hint: Describe what is happening for visitors who cannot see the image.
+              - label: Vertical crop focus (%)
+                name: focusY
+                widget: number
+                value_type: int
+                min: 0
+                max: 100
+                default: 50
+                hint: 50 centers the photo; a lower number keeps more of the top. Use the preview to check faces.
+          - label: Main program photo
+            name: heroPhoto
+            widget: object
+            collapsed: true
+            hint: Also used on the Programs overview page.
+            fields:
+              - label: Photo
+                name: image
+                widget: image
+              - label: Image description
+                name: alt
+                widget: string
+                hint: Describe what is happening for visitors who cannot see the image.
+              - label: Vertical crop focus (%)
+                name: focusY
+                widget: number
+                value_type: int
+                min: 0
+                max: 100
+                default: 50
+                hint: 50 centers the photo; a lower number keeps more of the top. Use the preview to check faces.
+          - label: Four-photo gallery
+            name: gallery
+            widget: list
+            min: 4
+            max: 4
+            collapsed: true
+            summary: '{{fields.caption}}'
+            label_singular: gallery photo
+            hint: 'Order: upper left, upper right, lower left, lower right on larger screens.'
+            fields:
+              - label: Photo
+                name: image
+                widget: image
+              - label: Image description
+                name: alt
+                widget: string
+                hint: Describe what is happening for visitors who cannot see the image.
+              - label: Vertical crop focus (%)
+                name: focusY
+                widget: number
+                value_type: int
+                min: 0
+                max: 100
+                default: 50
+                hint: 50 centers the photo; a lower number keeps more of the top. Use the preview to check faces.
+              - label: Caption
+                name: caption
+                widget: string
+          - label: Page wording and seasonal messages
+            name: copy
+            widget: object
+            collapsed: true
+            fields:
+              - label: Homepage banner description
+                name: bannerDescription
+                widget: text
+              - label: Main page headline
+                name: heroHeading
+                widget: string
+              - label: Introduction before the grade range
+                name: heroIntroduction
+                widget: text
+                hint: The website adds “in grades …” after this text using the grade range above.
+              - label: Subjects and topics introduction
+                name: heroTopics
+                widget: text
+              - label: Discoveries heading
+                name: introHeading
+                widget: string
+              - label: Program description
+                name: introText
+                widget: text
+              - label: Subjects paragraph
+                name: topicsText
+                widget: text
+              - label: About the school heading
+                name: aboutHeading
+                widget: string
+              - label: About the school paragraph
+                name: aboutText
+                widget: text
+              - label: Inquiry introduction label
+                name: inquiryEyebrow
+                widget: string
+              - label: Inquiry heading
+                name: inquiryHeading
+                widget: string
+              - label: Inquiry paragraph
+                name: inquiryText
+                widget: text
+              - label: Preparing for next summer message
+                name: preparingMessage
+                widget: text
+              - label: Season finished message
+                name: finishedMessage
+                widget: text
+        editor:
+          preview: true
       - label: 'Navigation'
         name: 'navigation'
         file: 'content/navigation.yml'

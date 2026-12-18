@@ -1,8 +1,8 @@
 import React from "react";
-import summerCamp from "../../content/summer-camp.json";
+import savedProgram from "../../content/summer-program.json";
 import { programState } from '../utils/summer-program';
 
-const SummerCampInquiry = ({ program = summerCamp }) => {
+const SummerProgramInquiry = ({ program = savedProgram }) => {
   const state = programState(program);
   if (!state.canInquire) return null;
   return (
@@ -22,4 +22,4 @@ const SummerCampInquiry = ({ program = summerCamp }) => {
   );
 };
 
-export default SummerCampInquiry;
+export default SummerProgramInquiry;

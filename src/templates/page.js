@@ -8,7 +8,7 @@ import { initForms } from "../components/forms";
 import StudentTestimonials from "../components/student-testimonials";
 import Faq from "../components/faq";
 import { SummerProgramSummary } from '../components/summer-program';
-import summerProgram from '../../content/summer-camp.json';
+import summerProgram from '../../content/summer-program.json';
 import { SUMMARY_MARKER } from '../utils/summer-program';
 
 const departmentPages = [

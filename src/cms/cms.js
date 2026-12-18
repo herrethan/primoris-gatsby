@@ -1,17 +1,17 @@
 import React from 'react';
 import CMS from 'netlify-cms-app';
 import baseConfig from '../../static/admin/config.yml';
-import savedProgram from '../../content/summer-camp.json';
+import savedProgram from '../../content/summer-program.json';
 import { SummerProgramBody } from '../components/summer-program';
-import SummerCampBanner from '../components/summer-camp-banner';
-import SummerCampInquiry from '../components/summer-camp-inquiry';
+import SummerProgramBanner from '../components/summer-program-banner';
+import SummerProgramInquiry from '../components/summer-program-inquiry';
 import { validateSummerProgram, programState } from '../utils/summer-program';
 import { isSummerCmsPreview, cmsConfiguration } from './summer-preview';
 import '../styles/colors.css';
 import '../styles/elements.css';
 import '../styles/page.css';
 import '../styles/buttons.css';
-import '../styles/summer-camp.css';
+import '../styles/summer-program.css';
 import './preview.css';
 
 const SummerProgramPreview = ({ entry, getAsset }) => {
@@ -31,19 +31,19 @@ const SummerProgramPreview = ({ entry, getAsset }) => {
   return <div className="summer-cms-preview">
     {problems.length > 0 && <aside className="summer-cms-notice"><strong>Before publishing</strong><ul>{problems.map(message => <li key={message}>{message}</li>)}</ul></aside>}
     <p className="summer-cms-label">Homepage banner</p>
-    {programState(program).showBanner ? <SummerCampBanner settings={program} resolveImage={resolveImage} /> : <p className="summer-cms-notice">The homepage banner is hidden with these settings.</p>}
+    {programState(program).showBanner ? <SummerProgramBanner settings={program} resolveImage={resolveImage} /> : <p className="summer-cms-notice">The homepage banner is hidden with these settings.</p>}
     <p className="summer-cms-label">Program page</p>
     <main className="content"><SummerProgramBody program={program} resolveImage={resolveImage} /></main>
-    <SummerCampInquiry program={program} />
+    <SummerProgramInquiry program={program} />
   </div>;
 };
 
-CMS.registerPreviewTemplate('summer-camp', SummerProgramPreview);
+CMS.registerPreviewTemplate('summer-program', SummerProgramPreview);
 CMS.registerEventListener({
   name: 'preSave',
   handler: ({ entry }) => {
     const data = entry.get('data');
-    if (entry.get('path') === 'content/summer-camp.json' || data.has('season')) {
+    if (entry.get('path') === 'content/summer-program.json' || data.has('season')) {
       const errors = validateSummerProgram(data.toJS());
       if (errors.length) throw new Error('Please review the Summer Program settings:\n' + errors.join('\n'));
     }
@@ -63,7 +63,7 @@ async function initializeCms() {
   if (preview) {
     window.repoFiles = {};
     window.repoFilesUnpublished = [];
-    writePreviewFile('content/summer-camp.json', JSON.stringify(savedProgram, null, 2));
+    writePreviewFile('content/summer-program.json', JSON.stringify(savedProgram, null, 2));
     const photos = [savedProgram.bannerPhoto, savedProgram.heroPhoto, ...savedProgram.gallery];
     await Promise.allSettled(photos.map(async photo => {
       const response = await fetch(photo.image);

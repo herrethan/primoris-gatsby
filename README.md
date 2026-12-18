@@ -43,7 +43,7 @@ checks and `npm run build` for Gatsby.
 
 The summer page lives at `/programs/summer-exploration`, with links from Programs
 and the homepage banner. All seasonal settings, copy, and six photos live in
-`content/summer-camp.json`, editable under **CMS → Config → Summer Program**. The old
+`content/summer-program.json`, editable under **CMS → Config → Summer Program**. The old
 `/programs/summer-camp` address permanently redirects through `netlify.toml` after
 deployment.
 
@@ -83,7 +83,7 @@ settings, date/year consistency while open, and the Programs summary marker.
 See [the Summer Program form guide](integrations/summer-camp/README.md) to preserve
 the existing Google Form's manual edits, configure its single thank-you reply,
 and link a Google Sheet for responses. The website's inquiry link is in
-`content/summer-camp.json` (also editable under CMS → Config → Summer Program).
+`content/summer-program.json` (also editable under CMS → Config → Summer Program).
 Keep the published form link configured for the summer inquiry button.
 The website CMS does not edit Google Form questions, Apps Script, or response
 Sheets; review/archive those separately during annual rollover.

@@ -15,36 +15,36 @@
   "offseasonInquiriesEnabled": false,
   "inquiryFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd-doLapgNafESBFpyBLRnuPwnMWc_UKsyJrpNPG9dltATuSw/viewform",
   "bannerPhoto": {
-    "image": "/img/summer-camp/IMG_1474.jpg",
+    "image": "/img/summer-program/IMG_1474.jpg",
     "alt": "Two students measuring and pouring liquid during a science experiment",
     "focusY": 50
   },
   "heroPhoto": {
-    "image": "/img/summer-camp/building-together.jpg",
+    "image": "/img/summer-program/building-together.jpg",
     "alt": "Two students proudly sharing their building-block creation",
     "focusY": 50
   },
   "gallery": [
     {
-      "image": "/img/summer-camp/painting-together.jpg",
+      "image": "/img/summer-program/painting-together.jpg",
       "alt": "Two young students exploring watercolors at an art table",
       "focusY": 50,
       "caption": "Make room for creativity"
     },
     {
-      "image": "/img/summer-camp/classroom-curiosity.jpg",
+      "image": "/img/summer-program/classroom-curiosity.jpg",
       "alt": "Two students watching a classroom activity with curiosity",
       "focusY": 50,
       "caption": "Follow a new curiosity"
     },
     {
-      "image": "/img/summer-camp/outdoor-friends.jpg",
+      "image": "/img/summer-program/outdoor-friends.jpg",
       "alt": "Five students smiling together outdoors on a sunny day",
       "focusY": 32,
       "caption": "Create new friendships"
     },
     {
-      "image": "/img/summer-camp/young-scientists.jpg",
+      "image": "/img/summer-program/young-scientists.jpg",
       "alt": "Two students wearing lab coats beside their science project",
       "focusY": 50,
       "caption": "Bring big ideas to life"

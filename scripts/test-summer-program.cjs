@@ -7,7 +7,7 @@ const React = require('react');
 const { renderToStaticMarkup } = require('react-dom/server');
 const cheerio = require('cheerio');
 const yaml = require('js-yaml');
-const saved = require('../content/summer-camp.json');
+const saved = require('../content/summer-program.json');
 const { programState, formatSeason, validateSummerProgram, summerSearchRecord, SUMMARY_MARKER } = require('../src/utils/summer-program');
 const { isSummerCmsPreview, cmsConfiguration } = require('../src/cms/summer-preview');
 
@@ -33,8 +33,8 @@ function loadComponent(name) {
 }
 
 const { SummerProgramBody, SummerProgramSummary } = loadComponent('../src/components/summer-program');
-const Banner = loadComponent('../src/components/summer-camp-banner').default;
-const Inquiry = loadComponent('../src/components/summer-camp-inquiry').default;
+const Banner = loadComponent('../src/components/summer-program-banner').default;
+const Inquiry = loadComponent('../src/components/summer-program-inquiry').default;
 const clone = () => JSON.parse(JSON.stringify(saved));
 const render = (component, props) => cheerio.load(renderToStaticMarkup(React.createElement(component, props)));
 
@@ -44,7 +44,7 @@ assert(programState(saved).canInquire);
 const current = render(SummerProgramBody, { program: saved });
 assert.equal(current('#summer-title').text(), 'Nurture your child’s spark');
 assert.equal(current('.summer-gallery figure').length, 4);
-assert.equal(current('.summer-gallery img').eq(1).attr('src'), '/img/summer-camp/classroom-curiosity.jpg');
+assert.equal(current('.summer-gallery img').eq(1).attr('src'), '/img/summer-program/classroom-curiosity.jpg');
 assert.equal(current('.summer-gallery img').eq(2).attr('style'), 'object-position:50% 32%');
 
 const nextYear = clone();
@@ -121,9 +121,9 @@ assert.equal(render(SummerProgramSummary, { program: newPhotos })('img').attr('s
 assert.equal(render(SummerProgramBody, { program: newPhotos })('.summer-gallery figcaption').last().text(), 'A new caption');
 
 const base = yaml.load(fs.readFileSync('static/admin/config.yml', 'utf8'));
-const summer = base.collections.find(item => item.name === 'config').files.find(item => item.name === 'summer-camp');
-assert.equal(summer.media_folder, '/static/img/summer-camp');
-assert.equal(summer.public_folder, '/img/summer-camp');
+const summer = base.collections.find(item => item.name === 'config').files.find(item => item.name === 'summer-program');
+assert.equal(summer.media_folder, '/static/img/summer-program');
+assert.equal(summer.public_folder, '/img/summer-program');
 assert(summer.fields.some(field => field.name === 'season'));
 assert(summer.fields.some(field => field.name === 'showHomepageBanner' && field.widget === 'boolean'));
 assert(summer.fields.some(field => field.name === 'bannerPhoto'));

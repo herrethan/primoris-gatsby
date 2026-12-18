@@ -6,7 +6,7 @@ reorders fields, or changes titles, descriptions, access, and publishing setting
 It sends the same thank-you email for every submission, regardless of selections.
 Registration links and conditional call/question replies have been removed.
 
-The website's existing form link is in `content/summer-camp.json`. Updating Apps
+The website's existing form link is in `content/summer-program.json`. Updating Apps
 Script does not require changing or deploying the website.
 
 ## Update the existing form's reply

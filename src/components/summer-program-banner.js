@@ -1,9 +1,9 @@
 import React from "react";
-import program from '../../content/summer-camp.json';
+import program from '../../content/summer-program.json';
 import { PROGRAM_NAME, PROGRAM_PATH, programState, formatSeason } from '../utils/summer-program';
 import { SummerProgramPhoto } from './summer-program';
 
-const SummerCampBanner = ({ settings = program, resolveImage }) => {
+const SummerProgramBanner = ({ settings = program, resolveImage }) => {
   if (!programState(settings).showBanner) return null;
   const schedule = formatSeason(settings.season);
   return (
@@ -24,4 +24,4 @@ const SummerCampBanner = ({ settings = program, resolveImage }) => {
   );
 };
 
-export default SummerCampBanner;
+export default SummerProgramBanner;

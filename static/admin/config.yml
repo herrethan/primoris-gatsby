@@ -90,10 +90,10 @@ collections:
     name: 'config'
     files: 
       - label: Summer Program
-        name: summer-camp
-        file: content/summer-camp.json
-        media_folder: /static/img/summer-camp
-        public_folder: /img/summer-camp
+        name: summer-program
+        file: content/summer-program.json
+        media_folder: /static/img/summer-program
+        public_folder: /img/summer-program
         fields:
           - label: Season details
             name: season

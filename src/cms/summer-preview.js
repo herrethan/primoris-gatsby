@@ -7,7 +7,7 @@ function isSummerCmsPreview(location) {
 function cmsConfiguration(base, preview) {
   if (!preview) return { ...base, load_config_file: false };
   const collection = base.collections.find(item => item.name === 'config');
-  const file = collection.files.find(item => item.name === 'summer-camp');
+  const file = collection.files.find(item => item.name === 'summer-program');
   return {
     ...base,
     load_config_file: false,

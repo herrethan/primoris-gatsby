@@ -5,7 +5,7 @@ const fs = require('fs');
 const { validateSummerProgram, SUMMARY_MARKER } = require('./src/utils/summer-program');
 
 exports.onPreBootstrap = ({ reporter }) => {
-  const settings = JSON.parse(fs.readFileSync(path.resolve('content/summer-camp.json'), 'utf8'));
+  const settings = JSON.parse(fs.readFileSync(path.resolve('content/summer-program.json'), 'utf8'));
   const errors = validateSummerProgram(settings);
   const programsPage = fs.readFileSync(path.resolve('content/page/programs/index.md'), 'utf8');
   if (programsPage.split(SUMMARY_MARKER).length !== 2) errors.push('The Programs page must contain its Summer Program summary marker exactly once.');

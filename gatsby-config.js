@@ -1,4 +1,4 @@
-const summerProgram = require('./content/summer-camp.json');
+const summerProgram = require('./content/summer-program.json');
 const { summerSearchRecord } = require('./src/utils/summer-program');
 
 module.exports = {

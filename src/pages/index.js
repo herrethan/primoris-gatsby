@@ -5,7 +5,7 @@ import Header from '../components/header';
 import Footer from '../components/footer';
 import Hero from '../../static/img/hero-1.jpg';
 import Faq from "../components/faq";
-import SummerCampBanner from "../components/summer-camp-banner";
+import SummerProgramBanner from "../components/summer-program-banner";
 
 const SiteIndex = () => {
   return (
@@ -25,7 +25,7 @@ const SiteIndex = () => {
           </div>
         </div>
       </Header>
-      <SummerCampBanner />
+      <SummerProgramBanner />
         <main className="content">
           <div className="row">
             <div className="column medium-6">

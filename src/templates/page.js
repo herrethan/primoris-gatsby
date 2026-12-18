@@ -7,7 +7,9 @@ import { initFullScreenToggle } from "../components/full-screen-toggle";
 import { initForms } from "../components/forms";
 import StudentTestimonials from "../components/student-testimonials";
 import Faq from "../components/faq";
-import SummerCampInquiry from "../components/summer-camp-inquiry";
+import { SummerProgramSummary } from '../components/summer-program';
+import summerProgram from '../../content/summer-program.json';
+import { SUMMARY_MARKER } from '../utils/summer-program';
 
 const departmentPages = [
   'English/Language Arts',
@@ -40,6 +42,7 @@ const PageTemplate = ({ data, location, pageContext }) => {
   const headerHeight = image ? (departmentPages.indexOf(page.frontmatter.title) > -1 ? 300 : 380) : 100;
 
   const darken = darkHeaderPages.indexOf(page.frontmatter.title) > -1;
+  const programSections = pageContext.slug === '/programs/' ? page.html.split(SUMMARY_MARKER) : null;
 
   return (
     <>
@@ -58,9 +61,11 @@ const PageTemplate = ({ data, location, pageContext }) => {
         )}
       </Header>
 
-      <main className="content" dangerouslySetInnerHTML={{ __html: page.html }} />
-
-      {pageContext.slug === '/programs/summer-exploration/' && <SummerCampInquiry />}
+      {programSections && programSections.length === 2 ? <main className="content">
+        <div dangerouslySetInnerHTML={{ __html: programSections[0] }} />
+        <SummerProgramSummary program={summerProgram} />
+        <div dangerouslySetInnerHTML={{ __html: programSections[1] }} />
+      </main> : <main className="content" dangerouslySetInnerHTML={{ __html: page.html }} />}
 
       {page.frontmatter.title === 'High school' && <StudentTestimonials />}
 
